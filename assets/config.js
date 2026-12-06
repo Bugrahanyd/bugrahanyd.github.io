@@ -12,7 +12,7 @@ window.PORTFOLYO = {
   linkedin: "https://tr.linkedin.com/in/bu%C4%9Frahan-ya%C4%9F%C4%B1z-demirci",
   bionluk: "https://bionluk.com/bugrahanyd",
   foto: true,            // img/foto.jpg eklenince true
-  eposta: ["dnbzmrt", "gmail.com"], // botlar toplamasın diye parçalı; sayfada JS birleştirir
+  eposta: ["bugrahanyd", "outlook.com"], // botlar toplamasın diye parçalı; sayfada JS birleştirir
 
   repolar: {
     "nightweft":        { ad: "nightweft",            acik: false },
