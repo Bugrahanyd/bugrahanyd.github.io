@@ -21,7 +21,7 @@ window.PORTFOLYO = {
     "hrndoc":           { ad: "hrn-doc-plus",         acik: true },
     "studyo":           { ad: "nightweft-studio",     acik: false },
     "tft-kayit":        { ad: "tft-match-recorder",   acik: true },
-    "bozkir":           { ad: "bozkir-survivors",     acik: false },
+    "pixel":            { ad: "pixel-game",           acik: false },
     "spark":            { ad: "spark-news-agent",     acik: false },
     "shiroa":           { ad: "shiroa",               acik: false },
     "hizli-not":        { ad: "quick-note",           acik: true },
