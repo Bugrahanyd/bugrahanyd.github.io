@@ -358,6 +358,29 @@ a.bag:hover { border-color: var(--acc); transform: translate(-2px, -2px); box-sh
   .eposta { border-bottom-width: 2px; }
 }
 
+/* ------------------------------------------------------------------ hareket (assets/hareket.js)
+   "anim" sınıfını <head>'deki küçük betik koyar (hareket azaltma kapalıysa).
+   Anime.js başlangıç değerlerini yazana kadar giriş öğeleri görünmez; dosya gelmezse betik sınıfı kaldırır. */
+.anim:not(.anim-hazir) .giris .istem > *,
+.anim:not(.anim-hazir) .giris .ad > span,
+.anim:not(.anim-hazir) .giris .foto,
+.anim:not(.anim-hazir) .giris .ozet,
+.anim:not(.anim-hazir) .giris .dugmeler > *,
+.anim:not(.anim-hazir) .giris .sayi { opacity: 0; }
+.yz-man .kelime { display: inline-block; }
+.sayiyor { font-variant-numeric: tabular-nums; }
+.anim .proje { transition: border-color .18s ease, box-shadow .3s ease; }
+@media (hover: hover) and (pointer: fine) {
+  .isikli { position: relative; isolation: isolate; }
+  .isikli::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    opacity: 0; transition: opacity .35s ease;
+    background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(198, 255, 61, 0.075), transparent 65%);
+  }
+  .isikli:hover::before { opacity: 1; }
+  .proje.isikli:hover { box-shadow: 4px 4px 0 rgba(198, 255, 61, 0.45); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
