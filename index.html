@@ -136,14 +136,17 @@
           <div class="proje-ust"><span>P/03 · WEB</span><span class="rozet suruyor">Yerelde çalışıyor</span></div>
           <h3 id="pcg" lang="en">CiteGrid</h3>
           <p class="proje-tur">Sitelerin YZ arama motorlarına görünürlüğünü denetleyen araç</p>
-<dl class="okuma" aria-label="Özet veriler"><div><dt>sürüm</dt><dd><b>4.0.0</b></dd></div><div><dt>npm bağımlılığı</dt><dd><b>0</b> · yalnız Node.js 24</dd></div><div><dt>kod</dt><dd><i>~7.8k satır</i></dd></div><div><dt>puan modeli</dt><dd><b>6</b> ağırlıklı başlık</dd></div><div><dt>testler</dt><dd><i>node:test, birim + entegrasyon</i></dd></div></dl>
+          <div class="proje-gorsel tek">
+            <a href="img/citegrid-rapor.webp" target="_blank" rel="noopener"><img src="img/citegrid-rapor.webp" alt="CiteGrid raporu: nightweft.app için altı başlıkta teknik puan ve YZ tarayıcılarına izin tablosu (arayüz İngilizce)" width="1280" height="800" loading="lazy" decoding="async"></a>
+          </div>
+<dl class="okuma" aria-label="Özet veriler"><div><dt>sürüm</dt><dd><b>4.0.0</b></dd></div><div><dt>npm bağımlılığı</dt><dd><b>0</b> · yalnız Node.js 24</dd></div><div><dt>kod</dt><dd><i>~8k satır</i></dd></div><div><dt>puan modeli</dt><dd><b>6</b> ağırlıklı başlık</dd></div><div><dt>testler</dt><dd><i>node:test, birim + entegrasyon</i></dd></div></dl>
         </div>
         <div class="proje-sag">
           <dl class="psb">
             <dt>Sorun</dt><dd>Bir sitenin ChatGPT arama, Perplexity, Google'ın YZ özellikleri ve YZ ajanları tarafından ne kadar okunabildiğini görmek zor; sorunlar dağınık dosyalarda.</dd>
-            <dt>Çözüm</dt><dd>URL'yi ve en çok 4 alt sayfayı 6 başlıklı, ağırlıklı ve deterministik bir modelle puanlar: RFC 9309'a göre robots.txt analizi, <b>llms.txt</b> ve agent.json denetimi, JSON-LD varlık grafiği, JS'siz okunabilirlik. Bulunan sorunlar için düzeltilmiş dosyaları kendi ZIP yazıcısıyla <b>Fix Kit</b> olarak paketler. Zamanlı yeniden denetim, webhook uyarıları ve CI için komut satırı aracı.</dd>
-            <dt>Rolüm</dt><dd>Ürün fikri ve kapsam; raporları gerçek sitelerde (kendi projelerim dahil) denetleyip kalibrasyon hatalarını bulmak ve neyin düzeleceğine karar vermek. Kod YZ ajanıyla (Antigravity), benim yönetimimde.</dd>
-            <dt>Sonuç</dt><dd>Her dış istek bir SSRF korumasından geçer: özel, loopback ve bulut metadata adresleri yönlendirmeden sonra da engellenir; yanıt boyutu ve süresi sınırlı. Ödeme webhook'larında ham gövde HMAC doğrulaması. Docker, Fly.io ve Render yapılandırmaları hazır.</dd>
+            <dt>Çözüm</dt><dd>URL'yi ve en çok 4 alt sayfayı 6 başlıklı, ağırlıklı ve deterministik bir modelle puanlar: RFC 9309'a göre robots.txt analizi, <b>llms.txt</b> denetimi, JSON-LD varlık grafiği, JS'siz okunabilirlik. Bulunan sorunlar için düzeltilmiş dosyaları kendi ZIP yazıcısıyla <b>Fix Kit</b> olarak paketler; yeni robots.txt sitenin mevcut kurallarını korur. Zamanlı yeniden denetim, webhook uyarıları ve CI için komut satırı aracı.</dd>
+            <dt>Rolüm</dt><dd>Ürün fikri ve kapsam; raporları gerçek sitelerde (kendi projelerim dahil) denetleyip kalibrasyon hatalarını bulmak ve neyin düzeleceğine karar vermek. Kod YZ ajanlarıyla (Antigravity, Claude Code), benim yönetimimde.</dd>
+            <dt>Sonuç</dt><dd>Puan aracın kendi teknik puanıdır, resmî bir Google ya da OpenAI ölçüsü değil. Her dış istek bir SSRF korumasından geçer: özel, loopback ve bulut metadata adresleri yönlendirmeden sonra da engellenir; yanıt boyutu ve süresi sınırlı. Ödeme webhook'larında ham gövde HMAC doğrulaması. Docker, Fly.io ve Render yapılandırmaları hazır.</dd>
           </dl>
           <ul class="teknik" aria-label="Teknolojiler"><li>Node.js 24</li><li>node:sqlite</li><li>node:test</li><li>JSON-LD</li><li>Docker</li><li>HMAC</li></ul>
           <div class="linkler">
