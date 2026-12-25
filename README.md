@@ -20,7 +20,7 @@ Live: **https://bugrahanyd.github.io** (Turkish) · **https://bugrahanyd.github.
 
 ### How it is updated
 - Text and layout: `index.html` (Turkish) and `en/index.html` (English), styles in `assets/app.css`.
-- Links in one place: `assets/config.js` (GitHub user, LinkedIn, which project repositories are public).
+- Repository links: `assets/config.js` (GitHub user, email, which project repositories are public).
 - After changing a CSS/JS file, bump the `?v=` version in both HTML files so browsers load the new file.
 - Commit and push to `main`; GitHub Pages publishes it within a minute or two.
 
@@ -42,6 +42,6 @@ Canlı: **https://bugrahanyd.github.io** (Türkçe) · **https://bugrahanyd.gith
 
 ### Nasıl güncellenir
 - Metin ve düzen: `index.html` (Türkçe) ve `en/index.html` (İngilizce), stiller `assets/app.css`.
-- Linkler tek yerde: `assets/config.js` (GitHub kullanıcısı, LinkedIn, hangi proje depolarının açık olduğu).
+- Depo linkleri: `assets/config.js` (GitHub kullanıcısı, e-posta, hangi proje depolarının açık olduğu).
 - CSS/JS dosyası değişince iki HTML dosyasındaki `?v=` sürüm numarasını artır; tarayıcı yeni dosyayı yükler.
 - `main` dalına commit + push; GitHub Pages bir iki dakikada yayına alır.

@@ -1,4 +1,4 @@
-/* Portfolyo: ayarları uygula (repo, LinkedIn, Bionluk, foto), dil düğmesi, e-posta kopyalama, ASCII alanı. */
+/* Portfolyo: ayarları uygula (repo, foto), dil düğmesi, e-posta kopyalama, ASCII alanı. */
 (function () {
   "use strict";
   var C = window.PORTFOLYO || {};
@@ -14,23 +14,6 @@
     a.target = "_blank";
     a.rel = "noopener";
     a.hidden = false;
-  });
-
-  /* ---------------------------------------------------------- LinkedIn / Bionluk */
-  Array.prototype.forEach.call(document.querySelectorAll("[data-cfg]"), function (el) {
-    var url = C[el.getAttribute("data-cfg")];
-    if (url) {
-      var a = document.createElement("a");
-      a.className = el.className.replace(/\bbos\b/, "").trim();
-      a.innerHTML = el.innerHTML;
-      a.href = url;
-      a.target = "_blank";
-      a.rel = "noopener";
-      a.removeAttribute("aria-disabled");
-      var bekle = a.querySelector("[data-bekle]");
-      if (bekle) bekle.textContent = bekle.getAttribute("data-bekle");
-      el.replaceWith(a);
-    }
   });
 
   /* ---------------------------------------------------------- fotoğraf */

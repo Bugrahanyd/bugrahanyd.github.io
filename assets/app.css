@@ -140,8 +140,6 @@ a { color: inherit; }
 .dugme:hover { border-color: var(--acc); color: var(--acc); transform: translate(-2px, -2px); box-shadow: 3px 3px 0 var(--acc); }
 .dugme.dolu { background: var(--acc); color: var(--acc-ink); border-color: var(--acc); }
 .dugme.dolu:hover { color: var(--acc-ink); box-shadow: 3px 3px 0 var(--ink); }
-.dugme[aria-disabled="true"] { opacity: 0.45; cursor: default; border-style: dashed; }
-.dugme[aria-disabled="true"]:hover { transform: none; box-shadow: none; color: var(--ink); border-color: var(--line-2); }
 
 .sayilar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 32px 0 0; border: 1px solid var(--line); background: var(--bg); }
 .sayi { padding: 18px 20px 16px; border-left: 1px solid var(--line); min-width: 0; }
@@ -193,7 +191,11 @@ a { color: inherit; }
 .okuma b { color: var(--acc); font-weight: 500; }
 .okuma i { color: var(--ink-2); font-style: normal; }
 .proje-gorsel { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 4px; }
-.proje-gorsel img { border: 1px solid var(--line); aspect-ratio: 16 / 10; object-fit: cover; background: var(--panel); }
+.proje-gorsel.tek { grid-template-columns: minmax(0, 1fr); }
+.proje-gorsel.tek img { aspect-ratio: auto; }
+.proje-gorsel a { display: block; min-width: 0; }
+.proje-gorsel a:hover img { border-color: var(--acc); }
+.proje-gorsel img { width: 100%; border: 1px solid var(--line); aspect-ratio: 16 / 10; object-fit: cover; background: var(--panel); }
 
 .psb { margin: 0; display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px 18px; }
 .psb dt { font: 600 11.5px/1.9 var(--f-mono); color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.08em; }
@@ -202,6 +204,8 @@ a { color: inherit; }
 .teknik { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .teknik li { font: 500 12px/1 var(--f-mono); padding: 6px 8px; border: 1px solid var(--line-2); color: var(--ink-2); }
 .linkler { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.kapali { margin: auto 0 0; font: 500 12.5px/1.4 var(--f-mono); color: var(--ink-3); }
+.kapali::before { content: "// "; color: var(--acc); }
 .linkler .dugme { min-height: 40px; font-size: 12.5px; }
 
 /* küçük yazılım işleri */
@@ -209,11 +213,11 @@ a { color: inherit; }
 .alt-bas h3 { margin: 0; font-weight: 800; font-size: clamp(1.3rem, 2.2vw, 1.7rem); text-transform: uppercase; letter-spacing: -0.01em; font-variation-settings: "wdth" 108; }
 .alt-bas p { margin: 0; font: 500 12.5px/1.4 var(--f-mono); color: var(--ink-3); }
 .liste { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.liste li { display: grid; grid-template-columns: minmax(150px, 2.2fr) minmax(0, 6fr) minmax(0, 2.6fr) auto; gap: 18px; align-items: baseline; padding: 15px 0; border-bottom: 1px solid var(--line); }
+.liste li { display: grid; grid-template-columns: minmax(150px, 2.2fr) minmax(0, 6fr) minmax(0, 2.6fr) 68px; gap: 18px; align-items: baseline; padding: 15px 0; border-bottom: 1px solid var(--line); }
 .liste .l-ad { font-weight: 700; font-size: 1.05rem; }
 .liste .l-ne { color: var(--ink-2); font-size: 0.97rem; }
 .liste .l-tek { font: 500 12px/1.5 var(--f-mono); color: var(--ink-3); }
-.liste .l-link { font: 600 12px/1 var(--f-mono); color: var(--acc); text-decoration: none; white-space: nowrap; }
+.liste .l-link { justify-self: end; font: 600 12px/1 var(--f-mono); color: var(--acc); text-decoration: none; white-space: nowrap; }
 .liste .l-link:hover { text-decoration: underline; }
 .liste li:hover .l-ad { color: var(--acc); }
 
@@ -271,7 +275,6 @@ a.medya-kart:hover { border-style: solid; border-color: var(--acc); }
 .rol h3 span { color: var(--ink-3); font-weight: 500; }
 .rol p { margin: 0; color: var(--ink-2); font-size: 0.97rem; }
 .rol a { color: var(--acc); }
-.satir-link[aria-disabled="true"] { color: var(--ink-3); font-family: var(--f-mono); font-size: 0.85em; }
 .zaman { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line-2); }
 .zaman li { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; padding: 9px 0 9px 18px; position: relative; }
 .zaman li::before { content: ""; position: absolute; left: -4px; top: 17px; width: 7px; height: 7px; background: var(--line-2); }
@@ -297,7 +300,6 @@ a.bag:hover { border-color: var(--acc); transform: translate(-2px, -2px); box-sh
 .bag .b-tur { font: 500 12px/1 var(--f-mono); color: var(--ink-3); }
 .bag b { font-size: 1.1rem; overflow-wrap: anywhere; }
 .bag span:last-child { color: var(--ink-2); font-size: 0.93rem; }
-.bag.bos { border-style: dashed; opacity: 0.6; }
 
 .alt { padding: 28px 0 40px; }
 .alt p { margin: 0 0 6px; font: 400 12.5px/1.6 var(--f-mono); color: var(--ink-3); max-width: 100ch; }
