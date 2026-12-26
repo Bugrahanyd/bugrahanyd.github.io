@@ -114,7 +114,7 @@ h1 span{display:block;white-space:nowrap}
 .h-okul{grid-column:1}
 .h-eniyi{grid-column:3/5;grid-row:2/4;text-decoration:none;display:flex;flex-direction:column;overflow:hidden;color:var(--y);background:var(--z)}
 .h-eniyi b{font:900 clamp(3.6rem,7.6vw,7.4rem)/.9 "Sofia XC",sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin:.06em 0 .12em}
-.h-eniyi-ne{font-size:1.15rem;line-height:1.3;font-weight:500;max-width:19ch}
+.h-eniyi-ne{font-size:1.15rem;line-height:1.3;font-weight:500}
 .h-eniyi:hover b{text-decoration:underline;text-decoration-thickness:.06em}
 .h-eniyi .damga{position:absolute;right:16px;bottom:14px}
 .h-ilet{grid-column:1/-1;padding:9px 14px 11px}
@@ -321,7 +321,7 @@ legend{float:left;width:100%}
   #defterdar h2{font-size:24vw}
   .baslik>.damga{position:relative;right:auto;bottom:auto;margin:20px 0 4px 6px}
   .h-eniyi .damga{font-size:2.3rem;right:10px;bottom:10px}
-  .h-eniyi-ne{max-width:9.4em}
+
   .h-eniyi b{font-size:20.5vw}
   .g-gorsel img,.g-gorsel2 img{height:auto}
   .g-gorsel a,.g-gorsel2 a{height:auto}
@@ -345,6 +345,8 @@ legend{float:left;width:100%}
   .cift,.staj{grid-template-columns:1fr}
   .kopya{position:relative;top:0;margin:-6px 6px 0 10px;padding:14px 14px 16px}
 }
+
+@media (max-width:345px){.h-eniyi{padding-bottom:96px}}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
