@@ -1,14 +1,16 @@
-/* Portfolyo: ayarları uygula (repo, foto), dil düğmesi, e-posta kopyalama, ASCII alanı. */
+/* Nüsha: ayarlar (repo linkleri, e-posta), tema, damgalar, örnek fiş ve karbon kopyalı staj formu. */
 (function () {
   "use strict";
   var C = window.PORTFOLYO || {};
-  var EN = document.documentElement.lang === "en";
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var kok = document.documentElement;
+  var EN = kok.lang === "en";
+  var $ = function (id) { return document.getElementById(id); };
+  var hepsi = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+  kok.classList.add("js");
 
-  /* ---------------------------------------------------------- GitHub repo düğmeleri */
-  var repolar = C.repolar || {};
-  Array.prototype.forEach.call(document.querySelectorAll("[data-repo]"), function (a) {
-    var r = repolar[a.getAttribute("data-repo")];
+  /* ---------- GitHub linkleri: yalnız açık depolar görünür */
+  hepsi("[data-repo]").forEach(function (a) {
+    var r = (C.repolar || {})[a.getAttribute("data-repo")];
     if (!r || !r.acik) { a.remove(); return; }
     a.href = "https://github.com/" + (r.sahip || C.github || "Bugrahanyd") + "/" + r.ad;
     a.target = "_blank";
@@ -16,92 +18,165 @@
     a.hidden = false;
   });
 
-  /* ---------------------------------------------------------- fotoğraf */
-  var foto = document.getElementById("foto");
-  if (foto && C.foto) {
-    var img = new Image();
-    img.alt = EN ? "Buğrahan Yağız Demirci" : "Buğrahan Yağız Demirci";
-    img.width = 224; img.height = 224;
-    img.decoding = "async";
-    img.onload = function () { foto.textContent = ""; foto.appendChild(img); };
-    img.src = foto.getAttribute("data-src");
-  }
-
-  /* ---------------------------------------------------------- dil düğmesi: aynı bölüme git */
-  var dil = document.getElementById("dil");
-  if (dil) {
-    var temel = dil.getAttribute("href").split("#")[0];
-    var guncelle = function () { dil.setAttribute("href", temel + (location.hash || "")); };
-    window.addEventListener("hashchange", guncelle);
-    guncelle();
-  }
-
-  /* ---------------------------------------------------------- e-posta (spam botları için HTML'de düz yazılmaz) */
+  /* ---------- e-posta (spam botları için HTML'de düz yazılmaz) */
   var ep = (C.eposta || []).join("@");
-  if (ep) {
-    Array.prototype.forEach.call(document.querySelectorAll("[data-ep]"), function (a) {
-      a.href = "mailto:" + ep;
-      if (a.hasAttribute("data-ep-yaz")) a.textContent = ep;
-    });
-  }
+  if (ep) hepsi("[data-ep]").forEach(function (a) {
+    a.href = "mailto:" + ep;
+    if (a.hasAttribute("data-ep-yaz")) a.textContent = ep;
+  });
 
-  /* ---------------------------------------------------------- e-posta kopyala */
-  var kop = document.getElementById("kopyala");
-  if (kop && ep && navigator.clipboard) {
-    kop.hidden = false;
-    var ilk = kop.textContent;
-    kop.addEventListener("click", function () {
-      navigator.clipboard.writeText(ep).then(function () {
-        kop.textContent = EN ? "Copied ✓" : "Kopyalandı ✓";
-        setTimeout(function () { kop.textContent = ilk; }, 1800);
+  function kopyalat(dugme, metinAl) {
+    if (!dugme || !navigator.clipboard) { if (dugme) dugme.hidden = true; return; }
+    dugme.hidden = false;
+    var ilk = dugme.textContent, t;
+    dugme.addEventListener("click", function () {
+      navigator.clipboard.writeText(metinAl()).then(function () {
+        dugme.textContent = EN ? "Copied" : "Kopyalandı";
+        duyur(dugme.textContent);
+        clearTimeout(t);
+        t = setTimeout(function () { dugme.textContent = ilk; }, 1800);
       }, function () { /* izin yoksa sessiz geç */ });
     });
   }
+  function duyur(m) { var d = $("duyuru"); if (d) d.textContent = m; }
 
-  /* ---------------------------------------------------------- ASCII alanı */
-  var pre = document.getElementById("ascii");
-  if (!pre) return;
-  var CH = " .·:-=+*#%";
-  var cols = 0, rows = 0, t = Math.random() * 100, timer = null, gorunur = true;
+  /* ---------- dil düğmesi: aynı bölüme git */
+  var dil = $("dil");
+  if (dil) {
+    var temel = dil.getAttribute("href").split("#")[0];
+    var dilGuncelle = function () { dil.setAttribute("href", temel + location.hash); };
+    window.addEventListener("hashchange", dilGuncelle);
+    dilGuncelle();
+  }
 
-  function olc() {
-    var w = pre.clientWidth, h = pre.clientHeight;
-    var cw = 7.8, ch = 13.65; // 13px IBM Plex Mono, line-height 1.05
-    cols = Math.min(140, Math.ceil(w / cw));
-    rows = Math.min(70, Math.ceil(h / ch));
+  /* ---------- tema: kâğıt (açık) / karbon (koyu) */
+  var tema = $("tema"), koyuMu = window.matchMedia("(prefers-color-scheme: dark)");
+  function karbonda() { var s = kok.getAttribute("data-tema"); return s ? s === "karbon" : koyuMu.matches; }
+  function temaYaz() {
+    var k = karbonda();
+    tema.textContent = k ? (EN ? "Paper" : "Kâğıt") : (EN ? "Carbon" : "Karbon");
+    tema.setAttribute("aria-label", k ? (EN ? "Paper side: light theme" : "Kâğıt yüzü: açık tema") : (EN ? "Carbon side: dark theme" : "Karbon yüzü: koyu tema"));
+    hepsi("meta[name=theme-color]").forEach(function (m) { m.content = k ? "#131312" : "#ffffff"; });
   }
-  function ciz() {
-    var out = "";
-    for (var y = 0; y < rows; y++) {
-      for (var x = 0; x < cols; x++) {
-        var v = Math.sin(x * 0.11 + t) * Math.cos(y * 0.19 - t * 0.7)
-              + Math.sin((x + y) * 0.05 + t * 0.4)
-              + Math.cos(Math.sqrt(x * x * 0.6 + y * y * 2.2) * 0.16 - t * 1.1);
-        var i = Math.floor(((v + 3) / 6) * CH.length);
-        out += CH.charAt(Math.max(0, Math.min(CH.length - 1, i)));
-      }
-      out += "\n";
-    }
-    pre.textContent = out;
+  if (tema) {
+    tema.hidden = false;
+    temaYaz();
+    tema.addEventListener("click", function () {
+      var y = karbonda() ? "kagit" : "karbon";
+      kok.setAttribute("data-tema", y);
+      try { localStorage.setItem("tema", y); } catch (e) { /* kapalıysa yalnız bu sayfada geçerli */ }
+      temaYaz();
+    });
+    if (koyuMu.addEventListener) koyuMu.addEventListener("change", temaYaz);
   }
-  function dongu() {
-    t += 0.045;
-    ciz();
-  }
-  function baslat() {
-    if (reduce || timer || !gorunur || document.hidden) return;
-    timer = setInterval(dongu, 110);
-  }
-  function durdur() { if (timer) { clearInterval(timer); timer = null; } }
 
-  olc(); ciz();
-  baslat();
-  window.addEventListener("resize", function () { olc(); ciz(); });
-  document.addEventListener("visibilitychange", function () { document.hidden ? durdur() : baslat(); });
+  /* ---------- kırmızı damgalar görününce vurur; üstteki uç bulunduğun nüshayı gösterir */
+  var vurlar = hepsi(".vur");
   if ("IntersectionObserver" in window) {
-    new IntersectionObserver(function (e) {
-      gorunur = e[0].isIntersecting;
-      gorunur ? baslat() : durdur();
-    }).observe(pre);
+    var g = new IntersectionObserver(function (l) {
+      l.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        g.unobserve(e.target);
+        setTimeout(function () { e.target.classList.add("vuruldu"); }, 260);
+      });
+    }, { threshold: 0.6 });
+    vurlar.forEach(function (v) { g.observe(v); });
+
+    var uclar = {}, serit = document.querySelector(".uclar");
+    hepsi(".uclar a").forEach(function (a) { uclar[a.getAttribute("href").slice(1)] = a; });
+    var b = new IntersectionObserver(function (l) {
+      l.forEach(function (e) {
+        var a = uclar[e.target.id];
+        if (!a || !e.isIntersecting) return;
+        for (var k in uclar) uclar[k].removeAttribute("aria-current");
+        a.setAttribute("aria-current", "true");
+        if (serit.scrollWidth > serit.clientWidth) serit.scrollLeft = a.offsetLeft - serit.offsetLeft - (serit.clientWidth - a.offsetWidth) / 2;
+      });
+    }, { rootMargin: "-45% 0px -54% 0px" });
+    Object.keys(uclar).forEach(function (k) { if ($(k)) b.observe($(k)); });
+  } else vurlar.forEach(function (v) { v.classList.add("vuruldu"); });
+
+  /* ---------- örnek fiş: borç = alacak değilse iade */
+  var fis = hepsi(".fis-tablo input"), oncekiFark = null;
+  function sayiAl(i) { return parseInt(i.value.replace(/\D/g, ""), 10) || 0; }
+  function bicim(n) { return n.toLocaleString(EN ? "en-US" : "tr-TR"); }
+  function denetle() {
+    var bo = 0, al = 0;
+    fis.forEach(function (i) { if (i.dataset.yon === "b") bo += sayiAl(i); else al += sayiAl(i); });
+    $("tb").textContent = bicim(bo);
+    $("ta").textContent = bicim(al);
+    var f = Math.abs(bo - al), tamam = f === 0 && bo > 0, d = $("fis-damga");
+    d.firstElementChild.textContent = tamam ? (EN ? "Passed" : "Kabul") : (EN ? "Returned" : "İade");
+    d.classList.toggle("gecti", tamam);
+    d.classList.toggle("ret", !tamam);
+    $("fis-yazi").textContent = tamam ? (EN ? "Debits equal credits. The entry is saved." : "Borç alacağa eşit. Fiş kaydedilir.")
+      : bo + al === 0 ? (EN ? "The entry is empty. Nothing to save." : "Fiş boş. Kaydedilecek bir şey yok.")
+      : (EN ? "Off by " + bicim(f) + " TL. This entry is not saved." : "Fark " + bicim(f) + " TL. Bu fiş kaydedilmez.");
+    if (oncekiFark !== null && oncekiFark !== tamam) {
+      d.classList.remove("vuruldu"); void d.offsetWidth; d.classList.add("vuruldu");
+    }
+    oncekiFark = tamam;
   }
+  if (fis.length) { fis.forEach(function (i) { i.addEventListener("input", denetle); }); denetle(); }
+
+  /* ---------- "Konuşalım" damgaları ve staj formu aynı listeyi paylaşır */
+  var dugmeler = hepsi(".mulakat"), isler = $("isler"), form = $("staj");
+  if (!form || !isler) return;
+  $("cift").hidden = false;
+  var kutular = dugmeler.map(function (d) {
+    var l = document.createElement("label"), k = document.createElement("input"), s = document.createElement("span");
+    k.type = "checkbox";
+    s.textContent = d.dataset.is;
+    l.appendChild(k); l.appendChild(s); isler.appendChild(l);
+    d.hidden = false;
+    d.setAttribute("aria-label", d.firstElementChild.textContent + ": " + d.dataset.is);
+    d.addEventListener("click", function () {
+      k.checked = !k.checked;
+      yaz();
+      duyur(d.dataset.is + (k.checked ? (EN ? " added to the internship form" : " staj formuna eklendi") : (EN ? " removed from the internship form" : " staj formundan çıkarıldı")));
+    });
+    return k;
+  });
+
+  /* dil değişince kaybolmasın: yalnız bu sekmede, sessionStorage'da */
+  try {
+    var kayit = JSON.parse(sessionStorage.getItem("staj") || "null");
+    if (kayit) {
+      kutular.forEach(function (k, i) { k.checked = !!kayit.i[i]; });
+      $("i-ad").value = kayit.a; $("i-kurum").value = kayit.k; $("i-not").value = kayit.n;
+      if (form.bicim[kayit.b]) form.bicim[kayit.b].checked = true;
+    }
+  } catch (e) { /* boş başla */ }
+
+  function secilenler() { return dugmeler.filter(function (d, i) { return kutular[i].checked; }).map(function (d) { return d.dataset.is; }); }
+  function metin() {
+    var ad = $("i-ad").value.trim(), kurum = $("i-kurum").value.trim(), ek = $("i-not").value.trim();
+    var bic = form.bicim.value, is = secilenler(), s = [EN ? "Hi Buğrahan," : "Merhaba Buğrahan,", ""];
+    s.push(EN ? "I looked at your portfolio and would like to talk about an internship." : "Portfolyonuzu inceledim, staj için konuşmak isterim.");
+    if (is.length) s.push((EN ? "Work I want to talk about: " : "Konuşmak istediğim işler: ") + is.join(", ") + ".");
+    if (bic) s.push((EN ? "Work setup: " : "Çalışma biçimi: ") + bic + ".");
+    if (ek) s.push("", ek);
+    if (ad || kurum) s.push("", [ad, kurum].filter(Boolean).join("\n"));
+    return s.join("\n");
+  }
+  function yaz() {
+    var m = metin(), n = 0;
+    dugmeler.forEach(function (d, i) { d.setAttribute("aria-pressed", String(kutular[i].checked)); if (kutular[i].checked) n++; });
+    $("metin").textContent = m;
+    var kurum = $("i-kurum").value.trim();
+    if (ep) $("gonder").href = "mailto:" + ep + "?subject=" + encodeURIComponent((EN ? "Internship" : "Staj") + (kurum ? ", " + kurum : "")) + "&body=" + encodeURIComponent(m.replace(/\n/g, "\r\n"));
+    var u = $("uc-sayi");
+    u.hidden = !n;
+    u.textContent = n;
+    var b = -1;
+    Array.prototype.forEach.call(form.bicim, function (r, i) { if (r.checked) b = i; });
+    try {
+      sessionStorage.setItem("staj", JSON.stringify({ i: kutular.map(function (k) { return k.checked; }), a: $("i-ad").value, k: $("i-kurum").value, n: $("i-not").value, b: b }));
+    } catch (e) { /* kapalıysa yalnız bu sayfada kalır */ }
+  }
+  form.addEventListener("input", yaz);
+  form.addEventListener("submit", function (e) { e.preventDefault(); });
+  yaz();
+  kopyalat($("kopyala"), function () { return ep; });
+  kopyalat($("metin-kopyala"), metin);
 })();

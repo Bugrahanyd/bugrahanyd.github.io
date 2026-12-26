@@ -5,11 +5,9 @@
  *   "GitHub" düğmesi sayfada görünür; `false` iken hiç görünmez (bozuk link olmaz).
  *   Adres https://github.com/<sahip>/<ad> biçiminde kurulur; sahip boşsa `github` kullanılır.
  * - LinkedIn ve Bionluk linkleri doğrudan index.html ve en/index.html içinde.
- * - foto: img/foto.jpg eklenince true yap; false iken baş harfler görünür.
  */
 window.PORTFOLYO = {
   github: "Bugrahanyd",
-  foto: true,            // img/foto.jpg eklenince true
   eposta: ["bugrahanyd", "outlook.com"], // botlar toplamasın diye parçalı; sayfada JS birleştirir
 
   repolar: {

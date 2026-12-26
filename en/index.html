@@ -3,455 +3,464 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0a0b09">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131312" media="(prefers-color-scheme: dark)">
 <title>Buğrahan Yağız Demirci | Software portfolio</title>
-<meta name="description" content="Management Information Systems student. I take web, mobile and desktop software from idea to release by directing AI coding agents: Nightweft, Defterdar, CiteGrid, HRN DOC+ and more.">
+<meta name="description" content="Management Information Systems student looking for a software development internship. I take web, mobile and desktop software from idea to release by directing AI coding agents: Nightweft, Defterdar, CiteGrid, HRN DOC+.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://bugrahanyd.github.io/en/">
 <meta property="og:title" content="Buğrahan Yağız Demirci | Software portfolio">
-<meta property="og:description" content="I take web, mobile and desktop software from idea to release by directing AI coding agents.">
+<meta property="og:description" content="Agents write the code. I decide whether it passes.">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://bugrahanyd.github.io/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Buğrahan Yağız Demirci, a portfolio laid out as an acceptance form">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://bugrahanyd.github.io/en/">
 <link rel="alternate" hreflang="tr" href="https://bugrahanyd.github.io/">
 <link rel="alternate" hreflang="en" href="https://bugrahanyd.github.io/en/">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<script>/* hareket: azaltma kapalıysa giriş animasyonuna hazırlan (assets/hareket.js); 2,5 sn içinde başlamazsa içerik normal görünür */(function(d){try{if("noModule"in HTMLScriptElement.prototype&&!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("anim");setTimeout(function(){if(!d.classList.contains("anim-hazir"))d.classList.remove("anim")},2500)}}catch(e){}})(document.documentElement)</script>
-<link rel="stylesheet" href="../assets/app.css?v=20261225a">
-<script src="../assets/config.js?v=20261225a" defer></script>
-<script src="../assets/app.js?v=20261225a" defer></script>
-<script type="module" src="../assets/hareket.js?v=20261225a"></script>
+<link rel="preload" href="../assets/font/sofia-sans-extra-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/font/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>/* seçilmiş temayı ilk boyamadan önce uygula */try{var t=localStorage.getItem("tema");if(t)document.documentElement.setAttribute("data-tema",t)}catch(e){}</script>
+<link rel="stylesheet" href="../assets/app.css?v=20261226a">
+<script src="../assets/config.js?v=20261226a" defer></script>
+<script src="../assets/app.js?v=20261226a" defer></script>
 </head>
 <body>
-<a class="atla" href="#projeler">Skip to projects</a>
+<a class="atla" href="#nightweft">Skip to the work</a>
+
+<svg class="gizli-svg" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="murekkep" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="7" result="g"/>
+    <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -5.5 3.9" result="m"/>
+    <feComposite in="SourceGraphic" in2="m" operator="in" result="s"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="3" result="d"/>
+    <feDisplacementMap in="s" in2="d" scale="2.4"/>
+  </filter>
+</svg>
 
 <header class="ust">
-  <div class="kap ust-ic">
-    <a class="logo" href="#giris" aria-label="Back to top">~/byd<span class="imlec" aria-hidden="true"></span></a>
-    <nav class="ust-nav" aria-label="Sections">
-      <a href="#projeler">Projects</a>
-      <a href="#yetenekler">Skills</a>
-      <a href="#yz">Working with AI</a>
-      <a href="#deneyim">Experience</a>
-      <a href="#iletisim">Contact</a>
-    </nav>
-    <a class="dugme ust-ilet" href="#iletisim">Contact</a>
-    <a class="dil-btn" id="dil" href="../" hreflang="tr" lang="tr" aria-label="Türkçe sürüm">TR <span aria-hidden="true">/ en</span></a>
+  <nav class="uclar" aria-label="Copies">
+    <a class="uc-beyaz" href="#giris">Form</a>
+    <a class="uc-sari" href="#nightweft">Nightweft</a>
+    <a class="uc-pembe" href="#defterdar" lang="tr">Defterdar</a>
+    <a class="uc-mavi" href="#citegrid">CiteGrid</a>
+    <a class="uc-yesil" href="#hrndoc">HRN DOC+</a>
+    <a class="uc-beyaz" href="#diger">More work</a>
+    <a class="uc-karbon" href="#yz">Who did what</a>
+    <a class="uc-beyaz" href="#deneyim">Background</a>
+    <a class="uc-sari" href="#iletisim">Internship form<span class="uc-sayi" id="uc-sayi" hidden></span></a>
+  </nav>
+  <div class="ust-ayar">
+    <button type="button" id="tema" hidden></button>
+    <a id="dil" href="../" hreflang="tr" lang="tr" aria-label="Türkçe sürüm">TR</a>
   </div>
 </header>
 
 <main>
 
-<!-- ============================================================ HERO -->
-<section class="giris" id="giris" aria-labelledby="ad">
-  <pre class="ascii" id="ascii" aria-hidden="true"></pre>
-  <div class="kap">
-    <p class="istem"><span><span class="dolar">$</span> whoami<span class="yanip" aria-hidden="true"></span></span><span class="durum-cip">Open to internships · software development</span></p>
-    <h1 class="ad" id="ad"><span>BUĞRAHAN YAĞIZ</span><span class="ad-2">DEMİRCİ</span></h1>
-
-    <div class="tanit">
-      <div class="foto" id="foto" data-src="../img/foto.jpg"><span class="foto-bas" aria-hidden="true">BYD</span></div>
-      <p class="ozet"><b>Management Information Systems student.</b> I take web, mobile and desktop software from idea to release by directing AI coding agents: I set the scope, the architecture and the definition of done, then have the agents write the code and I test it.</p>
-      <div class="dugmeler">
-        <a class="dugme dolu" data-ep href="#iletisim">Email <span aria-hidden="true">↗</span></a>
-        <a class="dugme" href="https://github.com/Bugrahanyd" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-        <a class="dugme" href="https://tr.linkedin.com/in/bu%C4%9Frahan-ya%C4%9F%C4%B1z-demirci" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-      </div>
+<!-- ============================================================ TUTANAK -->
+<section class="nusha beyaz ilk" id="giris" aria-labelledby="ad">
+  <div class="form kapak">
+    <div class="hane h-ad">
+      <p class="etiket">Delivered by</p>
+      <h1 id="ad" lang="tr"><span>Buğrahan Yağız</span> <span>Demirci</span></h1>
     </div>
+    <div class="hane h-foto">
+      <p class="etiket">Photo</p>
+      <img src="../img/foto.jpg" alt="Buğrahan Yağız Demirci" width="640" height="640">
+    </div>
+    <div class="hane h-aranan">
+      <p class="etiket">Looking for</p>
+      <p class="buyuk">A software development internship</p>
+      <p>Summer, voluntary, flexible length. Bursa, Zonguldak, Istanbul, Ankara, another city, or remote.</p>
+    </div>
+    <div class="hane h-okul">
+      <p class="etiket">Student</p>
+      <p class="orta">Management Information Systems, 2nd year</p>
+      <p lang="tr">Bandırma Onyedi Eylül University</p>
+    </div>
+    <div class="hane h-is">
+      <p class="etiket">What I do</p>
+      <p class="orta">I write down what to build and when it counts as done. AI agents write the code. I test it: if it fails it goes back, if it passes it ships.</p>
+    </div>
+    <a class="hane h-eniyi sari" href="#nightweft">
+      <span class="etiket">Best delivery</span>
+      <b lang="en">Nightweft</b>
+      <span class="h-eniyi-ne">A game price comparison site. Live in 10 languages.</span>
+      <span class="damga kabul vur" aria-hidden="true"><span>Passed</span><small>22 Nov 2026</small></span>
+    </a>
+    <p class="hane h-ilet">
+      <a data-ep href="#iletisim">Email</a>
+      <a href="https://github.com/Bugrahanyd" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://tr.linkedin.com/in/bu%C4%9Frahan-ya%C4%9F%C4%B1z-demirci" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </div>
+</section>
 
-    <dl class="sayilar">
-      <div class="sayi"><dt><b>commits</b> · Nightweft repo</dt><dd>732</dd></div>
-      <div class="sayi"><dt><b>languages</b> · nightweft.app live</dt><dd>10</dd></div>
-      <div class="sayi"><dt><b>APK</b> · HRN DOC+, down from 27 MB</dt><dd>17<small>MB</small></dd></div>
-      <div class="sayi"><dt><b>automated tests</b> · Defterdar, all passing</dt><dd>245</dd></div>
+<!-- ============================================================ SARI: NIGHTWEFT -->
+<span id="projeler"></span>
+<article class="nusha sari" id="nightweft" aria-labelledby="p1">
+  <div class="baslik">
+    <h2 id="p1" lang="en">Nightweft</h2>
+    <p class="ne">Game price comparison and discovery site</p>
+    <span class="damga vur"><span>Live</span><small>22 Nov 2026</small></span>
+  </div>
+  <div class="form nw">
+    <figure class="hane g-gorsel">
+      <a href="../img/nightdle-en.webp" target="_blank" rel="noopener"><img src="../img/nightdle-en.webp" alt="Nightdle, the daily guessing puzzle on nightweft.app: five modes and the Price Duel" width="1280" height="540" loading="lazy" decoding="async"></a>
+    </figure>
+    <div class="hane g-istek">
+      <h3 class="etiket">Request</h3>
+      <p class="orta">Game prices are scattered across stores. Comparing Turkish prices in one place is hard.</p>
+    </div>
+    <div class="hane g-teslim">
+      <h3 class="etiket">Delivered</h3>
+      <p>A site that puts store prices (IsThereAnyDeal data) on one page with Turkish prices first: a deals board, game pages, the daily puzzle <b>Nightdle</b> in 5 modes, and Live Pulse, which gathers official esports streams.</p>
+    </div>
+    <div class="hane g-rol">
+      <h3 class="etiket">My part</h3>
+      <p>Founder and product owner: idea, scope, a 10-part work plan, brand, design decisions, testing and the release call. A teammate handles server setup.</p>
+    </div>
+    <div class="hane g-sart">
+      <h3 class="etiket">Acceptance test: one miss and it goes back</h3>
+      <ul class="sartlar">
+        <li>Type check</li><li>Lint</li><li>Translation check</li><li>Build</li>
+      </ul>
+    </div>
+    <div class="hane g-sayi">
+      <h3 class="etiket">Record</h3>
+      <p class="sayi"><b>10</b> languages</p>
+      <p class="sayi"><b>732</b> commits</p>
+    </div>
+    <div class="hane g-alt">
+      <p class="teknik">Next.js 15, React 19, TypeScript, Tailwind CSS 4, Prisma, PostgreSQL, Docker, Caddy</p>
+      <p class="git"><a href="https://nightweft.app/en" target="_blank" rel="noopener">nightweft.app</a> <a href="https://nightweft.app/en/nightdle" target="_blank" rel="noopener">Nightdle</a></p>
+      <button class="mulakat" type="button" data-is="Nightweft" aria-pressed="false" hidden><span>Let's talk</span><small>adds to the form</small></button>
+    </div>
+  </div>
+</article>
+
+<!-- ============================================================ PEMBE: DEFTERDAR -->
+<article class="nusha pembe" id="defterdar" aria-labelledby="p2">
+  <div class="baslik">
+    <h2 id="p2" lang="tr">Defterdar</h2>
+    <p class="ne">Turkish bookkeeping app for the classroom and small businesses</p>
+    <span class="damga vur"><span>Running</span><small>private code</small></span>
+  </div>
+  <div class="form df">
+    <section class="hane fis" aria-labelledby="fis-b">
+      <h3 class="etiket" id="fis-b">Try the rule</h3>
+      <p class="orta">In Defterdar the database rejects any entry whose debits and credits differ. This one is off by 1 lira. Fix it.</p>
+      <div class="fis-tablo" role="group" aria-label="Sample journal entry">
+        <span class="fis-bas"></span><span class="fis-bas">Debit</span><span class="fis-bas">Credit</span>
+        <label for="f1"><b>120</b> Receivables</label><input id="f1" data-yon="b" inputmode="numeric" autocomplete="off" maxlength="7" value="12000"><i></i>
+        <label for="f2"><b>600</b> Domestic sales</label><i></i><input id="f2" data-yon="a" inputmode="numeric" autocomplete="off" maxlength="7" value="10000">
+        <label for="f3"><b>391</b> VAT payable</label><i></i><input id="f3" data-yon="a" inputmode="numeric" autocomplete="off" maxlength="7" value="1999">
+        <span class="fis-top">Total</span><output class="fis-top" id="tb" for="f1">12,000</output><output class="fis-top" id="ta" for="f2 f3">11,999</output>
+      </div>
+      <div class="fis-sonuc">
+        <span class="damga ret" id="fis-damga"><span>Returned</span></span>
+        <p id="fis-yazi" role="status">Off by 1 TL. This entry is not saved.</p>
+      </div>
+      <p class="kucuk">The rule is rewritten here for the demo; the amounts are samples and are sent nowhere.</p>
+    </section>
+    <figure class="hane g-gorsel">
+      <a href="../img/defterdar-beyanname.webp" target="_blank" rel="noopener"><img src="../img/defterdar-beyanname.webp" alt="Defterdar tax returns screen: draft VAT, withholding, stamp, advance and corporate tax returns for a sample company (Turkish interface)" width="1280" height="800" loading="lazy" decoding="async"></a>
+      <figcaption>Draft tax returns. The company shown is fictional.</figcaption>
+    </figure>
+    <div class="hane g-istek">
+      <h3 class="etiket">Request</h3>
+      <p>Invoices, entries, ledgers, the balance sheet and tax returns depend on each other; kept by hand, one mistake spreads to all. A simple app for both class and a small business.</p>
+    </div>
+    <div class="hane g-teslim">
+      <h3 class="etiket">Delivered</h3>
+      <p>Issuing an invoice creates the entry and the stock movement; the journal, general ledger, trial balance, balance sheet and income statement all come from the same records. Customer accounts, stock, cheques, depreciation, timesheets, payroll and 6 types of draft tax return. For students, statement analysis and an audit exercise in a ledger with planted mistakes. Nothing is sent to the tax office.</p>
+    </div>
+    <div class="hane g-rol">
+      <h3 class="etiket">My part</h3>
+      <p>Idea, scope and product decisions; trying the screens myself and listing what to fix, turning my accounting lecturer's requests into tasks.</p>
+    </div>
+    <div class="hane g-sayi">
+      <h3 class="etiket">Record</h3>
+      <p class="sayi"><b>245</b> automated tests, all passing</p>
+    </div>
+    <div class="hane g-alt">
+      <p class="teknik">Next.js 16, React 19, TypeScript, PostgreSQL, Prisma, Vitest, Playwright, Docker</p>
+      <button class="mulakat" type="button" data-is="Defterdar" aria-pressed="false" hidden><span>Let's talk</span><small>adds to the form</small></button>
+    </div>
+  </div>
+</article>
+
+<!-- ============================================================ MAVİ: CITEGRID -->
+<article class="nusha mavi" id="citegrid" aria-labelledby="p3">
+  <div class="baslik">
+    <h2 id="p3" lang="en">CiteGrid</h2>
+    <p class="ne">Audits how visible a website is to AI search engines</p>
+    <span class="damga vur"><span>Public code</span><small>version 4.0.0</small></span>
+  </div>
+  <div class="form cg">
+    <div class="hane g-istek">
+      <h3 class="etiket">Request</h3>
+      <p class="orta">How well can ChatGPT search, Perplexity and AI agents read a site? It is hard to tell, and the problems sit in scattered files.</p>
+    </div>
+    <figure class="hane g-gorsel">
+      <a href="../img/citegrid-rapor.webp" target="_blank" rel="noopener"><img src="../img/citegrid-rapor.webp" alt="CiteGrid report for nightweft.app: technical score in six areas and a table of which AI crawlers are allowed" width="1280" height="800" loading="lazy" decoding="async"></a>
+    </figure>
+    <section class="hane revizyon" aria-labelledby="rev-b">
+      <h3 class="etiket" id="rev-b">Return log, 25 December 2026</h3>
+      <p>What I sent back after reading its reports on real sites, my own included:</p>
+      <table>
+        <thead><tr><th scope="col">Returned</th><th scope="col">Fixed</th></tr></thead>
+        <tbody>
+          <tr><td>The generated robots.txt dropped the site's own rules</td><td>Rules are kept, private paths stay closed</td></tr>
+          <tr><td>It only looked at the first 80 links</td><td>No limit, the whole page is read</td></tr>
+          <tr><td>It took points off for a missing agent.json, which few sites have</td><td>A small bonus, never a penalty</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <div class="hane g-teslim">
+      <h3 class="etiket">Delivered</h3>
+      <p>Scores a URL plus up to 4 subpages in 6 areas: robots.txt per RFC 9309, llms.txt, JSON-LD, readability without JavaScript. Packs corrected files into a <b>Fix Kit</b> with its own ZIP writer. Scheduled re-checks, webhook alerts and a CLI for CI. The score is the tool's own, not an official metric.</p>
+    </div>
+    <div class="hane g-rol">
+      <h3 class="etiket">Security condition</h3>
+      <p>Every outbound request passes an SSRF guard: private, loopback and cloud-metadata addresses are blocked, also after redirects. Raw-body HMAC checks on payment webhooks.</p>
+    </div>
+    <div class="hane g-sayi">
+      <h3 class="etiket">Record</h3>
+      <p class="sayi"><b>0</b> npm dependencies</p>
+      <p class="sayi"><b>~8,000</b> lines</p>
+    </div>
+    <div class="hane g-alt">
+      <p class="teknik">Node.js 24, node:sqlite, node:test, JSON-LD, Docker, HMAC</p>
+      <p class="git"><a data-repo="citegrid" hidden>GitHub</a></p>
+      <button class="mulakat" type="button" data-is="CiteGrid" aria-pressed="false" hidden><span>Let's talk</span><small>adds to the form</small></button>
+    </div>
+  </div>
+</article>
+
+<!-- ============================================================ YEŞİL: HRN DOC+ -->
+<article class="nusha yesil" id="hrndoc" aria-labelledby="p4">
+  <div class="baslik">
+    <h2 id="p4" lang="en">HRN DOC+</h2>
+    <p class="ne">Android tablet app: files, notes and pixel art</p>
+    <span class="damga vur"><span>Public code</span><small>version 2.2.3</small></span>
+  </div>
+  <div class="form hd">
+    <figure class="hane g-gorsel">
+      <a href="../img/hrndoc-panel.webp" target="_blank" rel="noopener"><img src="../img/hrndoc-panel.webp" alt="HRN DOC+ side panel: Files, Pen+, Creativity+, Pixel+, Trash, Cleaner, Settings (Turkish interface)" width="1280" height="800" loading="lazy" decoding="async"></a>
+    </figure>
+    <figure class="hane g-gorsel2">
+      <a href="../img/hrndoc-pixel.webp" target="_blank" rel="noopener"><img src="../img/hrndoc-pixel.webp" alt="Pixel+ screen: pixel canvas, layer panel, opacity slider and colour palette (Turkish interface)" width="1280" height="800" loading="lazy" decoding="async"></a>
+    </figure>
+    <div class="hane kilo">
+      <h3 class="etiket">APK size</h3>
+      <p class="kilo-sayi"><s>27</s> <b>17</b> MB</p>
+      <p class="kilo-kare" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i></p>
+      <p class="kucuk">Each square is 1 MB. The red ones were cut.</p>
+    </div>
+    <div class="hane g-istek">
+      <h3 class="etiket">Request</h3>
+      <p class="orta">An ad-free file manager, a pen notebook and a pixel art tool in one app.</p>
+    </div>
+    <div class="hane g-teslim">
+      <h3 class="etiket">Delivered</h3>
+      <p><b>Files</b>, <b>Pen+</b> with handwriting-to-text, <b>Creativity+</b>, <b>Pixel+</b> with layers and animation, a cleaner. Updates reach the app from my own server.</p>
+    </div>
+    <div class="hane g-rol">
+      <h3 class="etiket">My part</h3>
+      <p>I wrote the requirements section by section, checked every version in emulator screenshots and on the tablet, and sent the bugs back. That is how it went from 1.1 to 2.2.3.</p>
+    </div>
+    <div class="hane g-alt">
+      <p class="teknik">Kotlin, Jetpack Compose, ML Kit, Android</p>
+      <p class="git"><a data-repo="hrndoc" hidden>GitHub</a></p>
+      <button class="mulakat" type="button" data-is="HRN DOC+" aria-pressed="false" hidden><span>Let's talk</span><small>adds to the form</small></button>
+    </div>
+  </div>
+</article>
+
+<!-- ============================================================ BEYAZ: DİĞER İŞLER + DÖKÜM + YETENEK -->
+<section class="nusha beyaz" id="diger" aria-labelledby="h-diger">
+  <div class="baslik"><h2 id="h-diger">More work</h2></div>
+
+  <div class="form fisler">
+    <article class="hane" id="studyo" aria-labelledby="s1">
+      <p class="damga kucuk-damga"><span>Running</span></p>
+      <h3 id="s1"><span lang="en">Nightweft</span> Studio</h3>
+      <p class="orta">A production and automation server that keeps running while my PC is off. Monthly cost: 0.</p>
+      <p>On Oracle Cloud's free ARM server: a Reels pipeline, a news radar, scheduled posts, the file box Aktar. Heavy ffmpeg jobs arrive as HMAC-signed requests. If an update fails to build, the server rolls back by itself. 210 commits.</p>
+      <p><b>My part:</b> the needs and the limits ("every tool stays simple"), using and testing it daily.</p>
+      <p class="teknik">Node.js, Docker, Caddy, Oracle Cloud, Chromium, ffmpeg. Private code.</p>
+      <button class="mulakat" type="button" data-is="Nightweft Studio" aria-pressed="false" hidden><span>Let's talk</span><small>adds to the form</small></button>
+    </article>
+    <article class="hane" id="nightweft-mobil" aria-labelledby="s2">
+      <p class="damga kucuk-damga"><span>In testing</span></p>
+      <h3 id="s2"><span lang="en">Nightweft</span> Mobile</h3>
+      <p class="orta">An Android app sharing code with the website: one fix lands in both places.</p>
+      <p>It reads price rules, dictionaries and puzzle logic straight from the site. Prices, Nightdle, Price Duel, the chat assistant Weft and a "can my PC run it" check. Signed APK; intentionally not published yet.</p>
+      <p><b>My part:</b> scope, the code-sharing decision, on-device testing.</p>
+      <p class="teknik">Expo, React Native, TypeScript, EAS Update. Private code.</p>
+      <button class="mulakat" type="button" data-is="Nightweft Mobile" aria-pressed="false" hidden><span>Let's talk</span><small>adds to the form</small></button>
+    </article>
+    <article class="hane" id="pixel" aria-labelledby="s3">
+      <p class="damga kucuk-damga"><span>Prototype</span></p>
+      <h3 id="s3" lang="en">Pixel Game</h3>
+      <p class="orta">A story-driven 2D pixel-art boss game (working title). The first 9 chapters are playable.</p>
+      <p>Boss fights, a free-roam map, a skill tree, saves, keyboard and gamepad. My own Story Tree tool maps the 59 story documents. All 48 automated tests pass. The art is placeholder; the story stays private until release.</p>
+      <p><b>My part:</b> the world, the main characters and the game decisions.</p>
+      <p class="teknik">Godot 4.8, GDScript, Node.js. Private code.</p>
+      <button class="mulakat" type="button" data-is="Pixel Game" aria-pressed="false" hidden><span>Let's talk</span><small>adds to the form</small></button>
+    </article>
+  </div>
+
+  <h3 class="ara" id="dokum">Itemised small work</h3>
+  <ul class="dokum">
+    <li><b>Adaptif Dil</b><span>Reviews your written English mistake by mistake and turns the mistakes into review cards and a daily puzzle.</span><em>Next.js, PostgreSQL, PWA</em></li>
+    <li><b>Hızlı Not</b><span>A hotkey note box for Windows; offline speech-to-text that learns from corrected words.</span><em>C#, Python, faster-whisper</em><a data-repo="hizli-not" hidden aria-label="Hızlı Not, GitHub">GitHub</a></li>
+    <li><b>Aktar</b><span>Moves files between phone, tablet and PC; one-command sending, auto-delete after 60 days.</span><em>Node.js, Service Worker, PWA</em><a data-repo="aktar" hidden aria-label="Aktar, GitHub">GitHub</a></li>
+    <li><b>TFT Kayıt</b><span>A tray app that records matches by itself without slowing the game; measured CPU share 0.3%.</span><em>C#, ffmpeg, NVENC / AMF</em><a data-repo="tft-kayit" hidden aria-label="TFT Kayıt, GitHub">GitHub</a></li>
+    <li><b>mix</b><span>Measures songs' BPM, key and loudness, scores compatibility with a transparent formula, makes beat-matched transitions.</span><em>Python, NumPy, ffmpeg</em><a data-repo="mix" hidden aria-label="mix, GitHub">GitHub</a></li>
+    <li><b>Spark News Agent</b><span>Collects news from RSS, writes original bilingual articles from verified facts, publishes to WordPress.</span><em>Python, Gemini, WordPress REST</em><a data-repo="spark" hidden aria-label="Spark News Agent, GitHub">GitHub</a></li>
+    <li><b>SHIROA</b><span>MVP of an AI-assisted music platform: separate frontend, backend and AI services. 144 commits in three weeks.</span><em>TypeScript, Python, Docker</em><a data-repo="shiroa" hidden aria-label="SHIROA, GitHub">GitHub</a></li>
+    <li><b>Game Mode</b><span>One shortcut lets only the game through the firewall and freezes background apps.</span><em>PowerShell, Windows Firewall</em><a data-repo="oyun-modu" hidden aria-label="GitHub">GitHub</a></li>
+    <li><b>HydRaboN Studio</b><span>Researches a topic and builds a vertical video; no sources, no video, only freely licensed images.</span><em>Node.js, Gemini, ffmpeg</em><a data-repo="hydrabon-studyo" hidden aria-label="HydRaboN Stüdyo, GitHub">GitHub</a></li>
+    <li><b>Playbook</b><span>A cross-project lessons log; the first guide an agent reads on a new project. 117 commits.</span><em>Markdown, Git</em><a data-repo="playbook" hidden aria-label="Playbook, GitHub">GitHub</a></li>
+    <li><b>Nightweft Reels</b><span>Game videos in my own voice. One video reached 24,092 views on day one; verified account.</span><em>Video</em><a href="https://www.instagram.com/nightweft/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><b>Music video remaster</b><span>A 1080p recording upscaled to 4K 60 fps and re-cut on the beat.</span><em>Real-ESRGAN, RIFE</em></li>
+    <li><b>Nightweft identity</b><span>The "Kesik" logo and a full brand kit, from favicon to app icon.</span><em>SVG</em></li>
+  </ul>
+
+  <h3 class="ara" id="yetenekler">Which tool, in which job</h3>
+  <p class="ara-alt">Only what was actually used in the projects.</p>
+  <table class="matris">
+    <caption class="gizli">Tools and the jobs they were used in</caption>
+    <thead><tr><td></td><th scope="col"><span>Nightweft</span></th><th scope="col"><span>Defterdar</span></th><th scope="col"><span>CiteGrid</span></th><th scope="col"><span>HRN DOC+</span></th><th scope="col"><span>Studio</span></th><th scope="col"><span>Mobile</span></th><th scope="col"><span>Pixel Game</span></th><th scope="col"><span>Small work</span></th></tr></thead>
+    <tbody>
+      <tr><th scope="row">TypeScript</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">JavaScript</th><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Python</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">C#</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">Kotlin</th><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">GDScript</th><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td></tr>
+      <tr><th scope="row">PowerShell</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">Next.js, React</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">React Native</th><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td></tr>
+      <tr><th scope="row">Jetpack Compose</th><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Tailwind CSS</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Node.js</th><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td></tr>
+      <tr><th scope="row">PostgreSQL</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">Prisma</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">SQLite</th><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Docker</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">Caddy</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Automated tests</th><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td></tr>
+      <tr><th scope="row">PWA</th><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">ffmpeg</th><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">ML Kit</th><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Gemini API</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">faster-whisper</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+      <tr><th scope="row">Claude Code, Antigravity</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================================================ KARBON: KİM NE YAPTI -->
+<section class="nusha karbon" id="yz" aria-labelledby="h-yz">
+  <div class="baslik"><h2 id="h-yz">Agents write the code. I decide whether it passes.</h2></div>
+  <div class="yz">
+    <table class="gorev">
+      <caption>How a job moves, and through whose hands</caption>
+      <thead><tr><th scope="col">Step</th><th scope="col">Me</th><th scope="col">Agent</th><th scope="col">What happens</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Idea</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><span class="gizli">no</span></td><td>What to build, for whom, why. A short note or a voice memo.</td></tr>
+        <tr><th scope="row">Plan</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><span class="gizli">no</span></td><td>Big work is split up and the acceptance test is written.</td></tr>
+        <tr><th scope="row">Build</th><td><span class="gizli">no</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td>Nearly all of the code in the sites, apps and tools.</td></tr>
+        <tr><th scope="row">Verify</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td>Build, measurement, screenshots. Then I use it myself.</td></tr>
+        <tr><th scope="row">Fix</th><td><span class="gizli">no</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td>Every mistake becomes a rule in the shared rulebook.</td></tr>
+        <tr><th scope="row">Ship</th><td><i class="x" aria-hidden="true"></i><span class="gizli">yes</span></td><td><span class="gizli">no</span></td><td>Only with my approval. Same for money, legal and deleting.</td></tr>
+      </tbody>
+    </table>
+    <div class="cizik">
+      <svg viewBox="0 0 488 72" role="img" aria-label="Claude is co-author on 713 of 732 commits"><defs><pattern id="cz" width="4" height="12" patternUnits="userSpaceOnUse"><rect width="2" height="9" fill="currentColor"/></pattern><pattern id="cz2" width="4" height="12" patternUnits="userSpaceOnUse"><rect width="2.6" height="9" class="cz2"/></pattern></defs><path d="M0 0H488V60H412V72H0Z" fill="url(#cz)"/><rect x="412" y="60" width="76" height="12" fill="url(#cz2)"/></svg>
+      <p><b>713 / 732</b> Each mark is a commit in the Nightweft repo. Claude is co-author on the white ones, not on the red ones. Every commit shows which agent wrote it.</p>
+    </div>
+    <p class="duzen"><b>The setup I built:</b> Claude Code and Antigravity read the same rulebook and the same memory. A work split file says who took what. A watcher flags risky steps (deleting, sending) and I am asked first. I know why each part was written and where the work stands.</p>
+  </div>
+</section>
+
+<!-- ============================================================ GEÇMİŞ -->
+<section class="nusha beyaz" id="deneyim" aria-labelledby="h-deneyim">
+  <div class="baslik"><h2 id="h-deneyim">Background</h2></div>
+  <div class="gecmis">
+    <dl class="roller">
+      <div><dt>Oct 2026, ongoing</dt><dd><b>Nightweft,</b> founder and product owner. Site, mobile app, production server and Instagram content.</dd></div>
+      <div><dt>Sep 2024, ongoing</dt><dd><b>HydRaboN,</b> team member. Nightweft's server infrastructure is shared with a teammate; a 4K music video remaster for the team channel.</dd></div>
+      <div><dt>Nov 2026, ongoing</dt><dd><b>Bionluk,</b> freelance. Voice-over and video work.</dd></div>
+      <div><dt>2025 - 2029 (expected)</dt><dd><b>Management Information Systems,</b> BSc, 2nd year. Bandırma Onyedi Eylül University. Coursework in databases and programming (C#). English B2.</dd></div>
     </dl>
-  </div>
-</section>
-
-<!-- ============================================================ PROJECTS -->
-<section class="bolum" id="projeler" aria-labelledby="h-projeler">
-  <div class="kap">
-    <header class="bolum-bas">
-      <span class="bolum-no">[01]</span>
-      <h2 id="h-projeler">Projects</h2>
-      <p>Every card answers the same four questions: what was the problem, what did I build, what was my role, what came out of it. Click an image to enlarge it.</p>
-    </header>
-
-    <div class="projeler">
-
-      <!-- P/01 Nightweft -->
-      <article class="proje" id="nightweft" aria-labelledby="p1">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/01 · WEB</span><span class="rozet yayinda">Live</span></div>
-          <h3 id="p1">Nightweft</h3>
-          <p class="proje-tur">Game price comparison and discovery site</p>
-          <div class="proje-gorsel tek">
-            <a href="../img/nightdle-en.webp" target="_blank" rel="noopener"><img src="../img/nightdle-en.webp" alt="Nightdle, the daily guessing puzzle on nightweft.app: five modes and the Price Duel" width="1280" height="540" loading="lazy" decoding="async"></a>
-          </div>
-<dl class="okuma" aria-label="Key figures"><div><dt>nightweft.app</dt><dd><b>live</b></dd></div><div><dt>launch</dt><dd><i>2026-11-22</i></dd></div><div><dt>languages</dt><dd><b>10</b></dd></div><div><dt>commits</dt><dd><b>732</b></dd></div><div><dt>nightdle modes</dt><dd><b>5</b> · new every day</dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Problem</dt><dd>Game prices are scattered across stores; comparing Turkish prices in one place is hard.</dd>
-            <dt>Solution</dt><dd>A site that puts store prices (IsThereAnyDeal data) on one page with Turkish prices first. Deals board, game pages, the daily guessing puzzle <b>Nightdle</b> (5 modes) and Live Pulse, which gathers official esports streams.</dd>
-            <dt>My role</dt><dd>Founder and product owner: idea, scope, a 10-part work plan, brand, design decisions, testing and the release call. AI agents wrote the code (Claude is co-author on 713 of 732 commits); server setup is handled by a teammate.</dd>
-            <dt>Outcome</dt><dd>Launched on 22 November 2026 in 10 languages. No task counted as done until type checks, lint, translation checks and the build passed. Only essential cookies; video players load after consent.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Technologies"><li>Next.js 15</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS 4</li><li>Prisma</li><li>PostgreSQL</li><li>Docker</li><li>Caddy</li></ul>
-          <div class="linkler">
-            <a class="dugme dolu" href="https://nightweft.app/en" target="_blank" rel="noopener">nightweft.app <span aria-hidden="true">↗</span></a>
-            <a class="dugme" href="https://nightweft.app/en/nightdle" target="_blank" rel="noopener">Nightdle <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- P/02 Defterdar -->
-      <article class="proje" id="defterdar" aria-labelledby="pdf">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/02 · WEB</span><span class="rozet yayinda">Running</span></div>
-          <h3 id="pdf" lang="tr">Defterdar</h3>
-          <p class="proje-tur">Turkish bookkeeping app for the classroom and small businesses</p>
-          <div class="proje-gorsel tek">
-            <a href="../img/defterdar-beyanname.webp" target="_blank" rel="noopener"><img src="../img/defterdar-beyanname.webp" alt="Defterdar tax returns screen: draft VAT, withholding, stamp, advance and corporate tax returns for a sample company (Turkish interface)" width="1280" height="800" loading="lazy" decoding="async"></a>
-          </div>
-<dl class="okuma" aria-label="Key figures"><div><dt>automated tests</dt><dd><b>245</b> · all passing</dd></div><div><dt>accounts</dt><dd><i>Turkish Uniform Chart</i></dd></div><div><dt>draft tax returns</dt><dd><b>6</b> types</dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Problem</dt><dd>Invoices, journal entries, ledgers, the balance sheet and tax returns all depend on each other; kept by hand, one mistake spreads to all of them. I wanted a simple Turkish app that works both in class and in a small business.</dd>
-            <dt>Solution</dt><dd>Issuing an invoice creates the journal entry and the stock movement; the <b>journal, general ledger, trial balance, balance sheet and income statement</b> all come from the same records. Also customer accounts, stock, cheques, depreciation, timesheets, payroll and draft tax returns. For students: financial statement analysis and an audit exercise in a ledger with planted mistakes.</dd>
-            <dt>My role</dt><dd>Idea, scope and product decisions; trying the screens myself and listing what to fix, turning my accounting lecturer's requests into tasks. AI agents (Claude Code, Antigravity) wrote the code.</dd>
-            <dt>Outcome</dt><dd>Runs on my own server behind a login. The database rejects any entry whose debits and credits don't match. Tax returns are drafts; nothing is sent to the tax office. The company in the screenshot is fictional.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Technologies"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Vitest</li><li>Playwright</li><li>Docker</li></ul>
-          <p class="kapali">Code in a private repository</p>
-        </div>
-      </article>
-
-      <!-- P/03 CiteGrid -->
-      <article class="proje" id="citegrid" aria-labelledby="pcg">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/03 · WEB</span><span class="rozet suruyor">Runs locally</span></div>
-          <h3 id="pcg">CiteGrid</h3>
-          <p class="proje-tur">Audits how visible a website is to AI search engines</p>
-          <div class="proje-gorsel tek">
-            <a href="../img/citegrid-rapor.webp" target="_blank" rel="noopener"><img src="../img/citegrid-rapor.webp" alt="CiteGrid report for nightweft.app: technical score in six areas and a table of which AI crawlers are allowed" width="1280" height="800" loading="lazy" decoding="async"></a>
-          </div>
-<dl class="okuma" aria-label="Key figures"><div><dt>version</dt><dd><b>4.0.0</b></dd></div><div><dt>npm deps</dt><dd><b>0</b> · Node.js 24 only</dd></div><div><dt>code</dt><dd><i>~8k lines</i></dd></div><div><dt>score model</dt><dd><b>6</b> weighted pillars</dd></div><div><dt>tests</dt><dd><i>node:test, unit + integration</i></dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Problem</dt><dd>It is hard to tell how well ChatGPT search, Perplexity, Google's AI features and AI agents can read a site; the problems are spread across many files.</dd>
-            <dt>Solution</dt><dd>Scores a URL plus up to 4 subpages on a deterministic, weighted 6-pillar model: robots.txt analysis per RFC 9309, <b>llms.txt</b> checks, JSON-LD entity graph, no-JS readability. Packs corrected files into a <b>Fix Kit</b> ZIP with a small built-in ZIP writer; the new robots.txt keeps the site's existing rules. Scheduled re-checks, webhook alerts and a CLI for CI pipelines.</dd>
-            <dt>My role</dt><dd>Product idea and scope; reviewing reports against real websites (including my own projects), finding calibration problems and deciding what to fix. Code generated by AI agents (Antigravity, Claude Code) under my direction.</dd>
-            <dt>Outcome</dt><dd>The score is the tool's own technical score, not an official Google or OpenAI metric. Every outbound request passes an SSRF guard: private, loopback and cloud-metadata addresses are blocked, also after redirects; response size and time are capped. Raw-body HMAC verification on payment webhooks. Docker, Fly.io and Render configs included.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Technologies"><li>Node.js 24</li><li>node:sqlite</li><li>node:test</li><li>JSON-LD</li><li>Docker</li><li>HMAC</li></ul>
-          <div class="linkler">
-            <a class="dugme" data-repo="citegrid" hidden>GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- P/04 HRN DOC+ -->
-      <article class="proje" id="hrndoc" aria-labelledby="p2">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/04 · ANDROID</span><span class="rozet suruyor">Ongoing</span></div>
-          <h3 id="p2">HRN DOC+</h3>
-          <p class="proje-tur">Android tablet app: files, notes and pixel art</p>
-          <div class="proje-gorsel">
-            <a href="../img/hrndoc-panel.webp" target="_blank" rel="noopener"><img src="../img/hrndoc-panel.webp" alt="HRN DOC+ side panel: Files, Pen+, Creativity+, Pixel+, Trash, Cleaner, Settings (Turkish interface)" width="1280" height="800" loading="lazy" decoding="async"></a>
-            <a href="../img/hrndoc-pixel.webp" target="_blank" rel="noopener"><img src="../img/hrndoc-pixel.webp" alt="Pixel+ screen: pixel canvas, layer panel, opacity slider and colour palette (Turkish interface)" width="1280" height="800" loading="lazy" decoding="async"></a>
-          </div>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Problem</dt><dd>I wanted an ad-free file manager, a pen notebook and a pixel art tool in one tablet app.</dd>
-            <dt>Solution</dt><dd><b>Files</b> (ad-free file manager), <b>Pen+</b> (pen notes with handwriting-to-text), <b>Creativity+</b>, <b>Pixel+</b> (layers, animation, drawing lessons, photo-to-pixel), a cleaner and in-app updates.</dd>
-            <dt>My role</dt><dd>Defined the requirements section by section; checked every version through emulator screenshots, tested it on the tablet and reported bugs. AI agents wrote the code.</dd>
-            <dt>Outcome</dt><dd>Started as a pen notebook and grew from <b>1.1 to 2.2.3</b>. APK size dropped <b>from 27 MB to 17 MB</b>. Updates are delivered into the app from my own server.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Technologies"><li>Kotlin</li><li>Jetpack Compose</li><li>ML Kit</li><li>Android</li></ul>
-          <div class="linkler">
-            <a class="dugme" data-repo="hrndoc" hidden>GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- P/05 Nightweft Studio -->
-      <article class="proje" id="studyo" aria-labelledby="p3">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/05 · SERVER</span><span class="rozet yayinda">Running</span></div>
-          <h3 id="p3">Nightweft Studio</h3>
-          <p class="proje-tur">Cloud server for content production and automation</p>
-<dl class="okuma" aria-label="Key figures"><div><dt>server</dt><dd><i>ARM · 2 cores · 12 GB</i></dd></div><div><dt>monthly cost</dt><dd><b>0</b></dd></div><div><dt>dependencies</dt><dd><b>none</b> · Node.js only</dd></div><div><dt>updates</dt><dd><i>signed package, no SSH</i></dd></div><div><dt>rollback</dt><dd><b>automatic</b></dd></div><div><dt>commits</dt><dd><b>210</b></dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Problem</dt><dd>Video and post production, scheduled publishing and personal tools had to keep running while my PC is off, at no monthly cost.</dd>
-            <dt>Solution</dt><dd>A hub running in Docker on Oracle Cloud's free ARM server: a Reels production pipeline, a news radar, scheduled Instagram posts, the cross-device file box <b>Aktar</b> and the HRN DOC+ update server. <b>Hybrid render:</b> heavy ffmpeg and yt-dlp jobs run on the server via HMAC-signed requests.</dd>
-            <dt>My role</dt><dd>Set the needs and the limits ("every tool stays simple"); daily user and tester. Code, setup and maintenance done with AI agents.</dd>
-            <dt>Outcome</dt><dd>Caddy renews HTTPS certificates on its own. Single password gate: only a hash is stored and failed attempts are rate-limited. If an update fails to build, the server rolls back by itself.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Technologies"><li>Node.js</li><li>Docker</li><li>Caddy</li><li>Oracle Cloud</li><li>Chromium</li><li>ffmpeg</li><li>HMAC</li></ul>
-          <p class="kapali">Code in a private repository</p>
-        </div>
-      </article>
-
-      <!-- P/06 Nightweft Mobile -->
-      <article class="proje" id="nightweft-mobil" aria-labelledby="p5">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/06 · MOBILE</span><span class="rozet bekliyor">In testing</span></div>
-          <h3 id="p5">Nightweft Mobile</h3>
-          <p class="proje-tur">Android app sharing code with the website</p>
-<dl class="okuma" aria-label="Key figures"><div><dt>platform</dt><dd><i>Android (Expo)</i></dd></div><div><dt>shared code</dt><dd><b>price rules, dictionaries, puzzle</b></dd></div><div><dt>updates</dt><dd><i>OTA (EAS Update)</i></dd></div><div><dt>status</dt><dd><i>in testing, unreleased</i></dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Problem</dt><dd>Bring the site's features to the phone without keeping two separate codebases in sync by hand.</dd>
-            <dt>Solution</dt><dd>An app that reads price rules, translation dictionaries and puzzle logic straight from the website code, so one fix lands in both places. Prices, Nightdle, Price Duel, the chat assistant Weft and a "Can my PC run this game?" check.</dd>
-            <dt>My role</dt><dd>Scope and the code-sharing decision, on-device testing.</dd>
-            <dt>Outcome</dt><dd>Signed APK; small updates reach the app without a store release. Tested on my phone; intentionally not published yet.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Technologies"><li>Expo</li><li>React Native</li><li>TypeScript</li><li>EAS Update</li></ul>
-          <p class="kapali">Code in a private repository</p>
-        </div>
-      </article>
-
-      <!-- P/07 Pixel Game -->
-      <article class="proje" id="pixel" aria-labelledby="p6">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/07 · GAME</span><span class="rozet suruyor">Prototype</span></div>
-          <h3 id="p6">Pixel Game</h3>
-          <p class="proje-tur">Story-driven 2D pixel-art boss game (working title)</p>
-<dl class="okuma" aria-label="Key figures"><div><dt>engine</dt><dd><i>Godot 4.8</i></dd></div><div><dt>platform</dt><dd><i>PC / mobile</i></dd></div><div><dt>playable</dt><dd><b>first 9 chapters</b></dd></div><div><dt>automated tests</dt><dd><b>48</b> · all passing</dd></div><div><dt>story docs</dt><dd><b>59</b></dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Problem</dt><dd>Build a sellable, story-heavy game with a small team. The world and its rules have to settle first, then the fights have to prove that they feel good.</dd>
-            <dt>Solution</dt><dd>World, characters and game structure live in 59 documents, shown with their links in my own <b>Story Tree</b> tool. On top of that, a <b>playable prototype</b> in Godot: boss fights, a free-roam map, a skill tree, relationships, saves, Turkish and English, keyboard and gamepad.</dd>
-            <dt>My role</dt><dd>The world, the main characters and the game decisions are mine. AI agents wrote the prototype code and made the placeholder art.</dd>
-            <dt>Outcome</dt><dd>The first 9 chapters can be started from the menu and played. The art is placeholder; the real character designs come next. Story details stay private until release.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Technologies"><li>Godot 4.8</li><li>GDScript</li><li>Node.js</li><li>Pixel art</li><li>Game design</li></ul>
-          <p class="kapali">Code in a private repository</p>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="alt-bas">
-      <h3>Smaller work</h3>
-      <p>tools, bots, experiments</p>
-    </div>
-    <ul class="liste">
-      <li><span class="l-ad" lang="tr">Adaptif Dil</span><span class="l-ne">A language app that reviews your written English mistake by mistake and turns the mistakes into review cards and a daily puzzle.</span><span class="l-tek">Next.js · PostgreSQL · PWA</span></li>
-      <li><span class="l-ad">Hızlı Not</span><span class="l-ne">A hotkey note box for Windows; offline speech-to-text that learns from corrected words.</span><span class="l-tek">C# · Python · faster-whisper</span><a class="l-link" data-repo="hizli-not" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">Aktar</span><span class="l-ne">A PWA for moving files between phone, tablet and PC; one-command sending, auto-delete after 60 days.</span><span class="l-tek">Node.js · Service Worker · PWA</span><a class="l-link" data-repo="aktar" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">Spark News Agent</span><span class="l-ne">A bot that collects news from RSS, writes original bilingual articles from verified facts and publishes them to WordPress on its own.</span><span class="l-tek">Python · Gemini · WordPress REST</span><a class="l-link" data-repo="spark" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">SHIROA</span><span class="l-ne">MVP of an AI-assisted music platform: separate frontend, backend and AI services. 144 commits in three weeks.</span><span class="l-tek">TypeScript · Python · Docker</span><a class="l-link" data-repo="shiroa" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">mix</span><span class="l-ne">A CLI that measures songs' BPM, key and loudness, scores compatibility with a transparent formula and makes beat-matched transitions.</span><span class="l-tek">Python · numpy · ffmpeg</span><a class="l-link" data-repo="mix" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">TFT Kayıt</span><span class="l-ne">A tray app that records matches by itself without slowing the game; measured CPU share 0.3%.</span><span class="l-tek">C# · ffmpeg · NVENC / AMF</span><a class="l-link" data-repo="tft-kayit" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">Game Mode</span><span class="l-ne">One shortcut lets only the game through the firewall and freezes background apps.</span><span class="l-tek">PowerShell · Windows Firewall</span><a class="l-link" data-repo="oyun-modu" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">HydRaboN Studio</span><span class="l-ne">An experiment that researches a topic and builds a vertical video; no sources, no video, and only freely licensed images.</span><span class="l-tek">Node.js · Gemini · ffmpeg</span><a class="l-link" data-repo="hydrabon-studyo" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">Playbook</span><span class="l-ne">A cross-project lessons log; the first guide an agent reads on a new project. 117 commits.</span><span class="l-tek">Markdown · Git</span><a class="l-link" data-repo="playbook" hidden>GitHub ↗</a></li>
-    </ul>
-
-    <div class="alt-bas">
-      <h3>Content and media</h3>
-      <p>outside software, briefly</p>
-    </div>
-    <div class="medya">
-      <a class="medya-kart" href="https://www.instagram.com/nightweft/" target="_blank" rel="noopener"><span class="m-tur">Instagram · @nightweft</span><b>Nightweft Reels</b><span>Game videos in my own voice. One video reached 24,092 views on day one; verified account.</span></a>
-      <div class="medya-kart"><span class="m-tur">Video · 4K</span><b>Music video remaster</b><span>A 1080p recording upscaled to 4K 60 fps with Real-ESRGAN and RIFE, re-cut on the beat.</span></div>
-      <div class="medya-kart"><span class="m-tur">Brand · SVG</span><b>Nightweft identity</b><span>The "Kesik" logo and a full brand kit, from favicon to app icon.</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================ SKILLS -->
-<section class="bolum" id="yetenekler" aria-labelledby="h-yetenek">
-  <div class="kap">
-    <header class="bolum-bas">
-      <span class="bolum-no">[02]</span>
-      <h2 id="h-yetenek">Skills</h2>
-      <p>Only what was actually used in the projects, with where it was used.</p>
-    </header>
-    <div class="yetenek">
-      <div class="y-grup">
-        <h3>Languages</h3>
-        <ul>
-          <li>TypeScript <span>Nightweft, Defterdar</span></li>
-          <li>JavaScript <span>Studio, CiteGrid</span></li>
-          <li>Python <span>Spark, mix</span></li>
-          <li>C# <span>TFT Kayıt, Quick Note</span></li>
-          <li>Kotlin <span>HRN DOC+</span></li>
-          <li>PowerShell <span>Game Mode</span></li>
-          <li>HTML / CSS <span>this site</span></li>
-        </ul>
-      </div>
-      <div class="y-grup">
-        <h3>Web and mobile</h3>
-        <ul>
-          <li>Next.js <span>Nightweft</span></li>
-          <li>React <span>Nightweft</span></li>
-          <li>Tailwind CSS <span>Nightweft</span></li>
-          <li>React Native <span>Expo</span></li>
-          <li>Jetpack Compose <span>HRN DOC+</span></li>
-          <li>PWA <span>Aktar, Defterdar</span></li>
-        </ul>
-      </div>
-      <div class="y-grup">
-        <h3>Backend and infra</h3>
-        <ul>
-          <li>Node.js <span>Studio</span></li>
-          <li>PostgreSQL <span>Defterdar, Nightweft</span></li>
-          <li>SQLite <span>CiteGrid</span></li>
-          <li>Docker <span>Studio, site</span></li>
-          <li>Caddy <span>HTTPS</span></li>
-          <li>Oracle Cloud <span>ARM</span></li>
-          <li>Testing <span>Vitest, Playwright</span></li>
-          <li>Git / GitHub <span>all projects</span></li>
-        </ul>
-      </div>
-      <div class="y-grup">
-        <h3>Media, AI, games</h3>
-        <ul>
-          <li>ffmpeg <span>capture, render</span></li>
-          <li>Gemini API <span>Spark</span></li>
-          <li>faster-whisper <span>Hızlı Not</span></li>
-          <li>ML Kit <span>HRN DOC+</span></li>
-          <li>Claude Code, Antigravity <span>agents</span></li>
-          <li>Godot <span>Pixel Game</span></li>
-        </ul>
-      </div>
-    </div>
-    <p class="not">AI agents wrote most of the code. I owned the scope, the acceptance criteria and the testing; I know why each part was written and where the work stands.</p>
-  </div>
-</section>
-
-<!-- ============================================================ AI -->
-<section class="bolum" id="yz" aria-labelledby="h-yz">
-  <div class="kap">
-    <header class="bolum-bas">
-      <span class="bolum-no">[03]</span>
-      <h2 id="h-yz">Working with AI</h2>
-      <p>No exaggeration: I don't type the lines of code. I decide what the agents build, under which rules, and when the work counts as done.</p>
-    </header>
-
-    <p class="yz-man">Agents write the code. <em>I build the system, the rules and the decisions.</em></p>
-
-    <div class="uc">
-      <div>
-        <h3>My job</h3>
-        <ul>
-          <li><b>Scope:</b> what to build, for whom, and why.</li>
-          <li><b>Planning:</b> breaking big work into parts and ordering them.</li>
-          <li><b>Acceptance:</b> builds, measurements, screenshots; then I use it myself.</li>
-          <li><b>Final say:</b> money, legal, publishing and anything irreversible.</li>
-        </ul>
-      </div>
-      <div>
-        <h3>The agents' job</h3>
-        <ul>
-          <li><b>Code:</b> nearly all of the sites, apps and tools.</li>
-          <li><b>Automation:</b> editing, scheduled publishing, server upkeep.</li>
-          <li><b>Research:</b> source checks, similarity searches.</li>
-          <li><b>Records:</b> writing every decision to shared memory.</li>
-        </ul>
-      </div>
-      <div>
-        <h3>The setup I built</h3>
-        <ul>
-          <li><b>Two agents, one rulebook:</b> Claude Code and Antigravity read the same rules and the same memory.</li>
-          <li><b>Work split file:</b> who took what, what not to touch.</li>
-          <li><b>Watcher:</b> flags risky steps (deleting, sending); on errors I'm asked first.</li>
-          <li><b>Traceability:</b> every commit shows which agent wrote it.</li>
-        </ul>
-      </div>
-    </div>
-
-    <ol class="akis" aria-label="How a task flows">
-      <li><b>Idea</b><span>A short note or a voice memo.</span></li>
-      <li><b>Plan</b><span>Decisions made one by one.</span></li>
-      <li><b>Build</b><span>The agent writes; long jobs run in the background.</span></li>
-      <li><b>Verify</b><span>Build, measurement, screenshots.</span></li>
-      <li><b>Fix</b><span>Every mistake becomes a rule.</span></li>
-      <li><b>Ship</b><span>Only with my approval.</span></li>
+    <ol class="zaman" aria-label="Timeline">
+      <li><time>Nov 2025</time><span>SHIROA, first large project</span></li>
+      <li><time>15 Oct 2026</time><span>First Nightweft commit</span></li>
+      <li><time>21-30 Oct</time><span>Studio moved to the cloud, Nightdle live</span></li>
+      <li><time>1 Nov</time><span>Nightweft Mobile</span></li>
+      <li><time>9-10 Nov</time><span>Aktar, Hızlı Not</span></li>
+      <li><time>16-18 Nov</time><span>HRN DOC+ 2.0, TFT Kayıt</span></li>
+      <li class="onemli"><time>22 Nov</time><span>nightweft.app live in 10 languages</span></li>
+      <li><time>2 Dec</time><span>CiteGrid 4.0.0</span></li>
+      <li><time>14-16 Dec</time><span>Defterdar running, Pixel Game playable</span></li>
     </ol>
-
-    <div class="kanitlar">
-      <div class="kanit"><div class="k-sayi">713<small> / 732</small></div><p>Commits in the Nightweft repo with Claude as co-author.</p></div>
-      <div class="kanit"><div class="k-sayi">2<small> agents</small></div><p>Working in the same repos with a shared rulebook and shared memory.</p></div>
-      <div class="kanit"><div class="k-sayi">1<small> rulebook</small></div><p>A rule given to one agent reaches the other. Paid services, publishing and deleting never happen without my approval.</p></div>
-    </div>
   </div>
 </section>
 
-<!-- ============================================================ EXPERIENCE -->
-<section class="bolum" id="deneyim" aria-labelledby="h-deneyim">
-  <div class="kap">
-    <header class="bolum-bas">
-      <span class="bolum-no">[04]</span>
-      <h2 id="h-deneyim">Experience</h2>
-    </header>
-    <div class="deneyim">
-      <div class="roller">
-        <div class="rol"><span class="r-tarih">Oct 2026 → present</span><h3>Nightweft <span>· founder, product owner</span></h3><p>Game discovery site, mobile app, production server and Instagram content. Product decisions, work planning, testing and releases.</p></div>
-        <div class="rol"><span class="r-tarih">Sep 2024 → now</span><h3>HydRaboN <span>· team member</span></h3><p>Team projects: Nightweft's server infrastructure is shared with a teammate; a 4K music video remaster for the team channel.</p></div>
-        <div class="rol"><span class="r-tarih">Nov 2026 → present</span><h3>Bionluk <span>· freelance</span></h3><p>Freelance profile for voice-over and video work. <a href="https://bionluk.com/bugrahanyd" target="_blank" rel="noopener">Bionluk profile ↗</a></p></div>
-        <div class="rol"><span class="r-tarih">2025 → 2029 (expected)</span><h3>Management Information Systems <span>· BSc, 2nd year</span></h3><p>Bandırma Onyedi Eylül University. Coursework in databases and programming (C#). English: B2.</p></div>
+<!-- ============================================================ SARI + PEMBE: STAJ FORMU -->
+<section class="nusha sari son" id="iletisim" aria-labelledby="h-iletisim">
+  <div class="baslik">
+    <h2 id="h-iletisim">Internship form</h2>
+    <p class="ne">Fill it in and the carbon copy becomes your email. This is the fastest way to reach me.</p>
+  </div>
+  <p class="adres"><a data-ep data-ep-yaz href="#iletisim">bugrahanyd [at] outlook [dot] com</a> <button type="button" id="kopyala" hidden>Copy address</button></p>
+  <div class="cift" id="cift" hidden>
+    <form class="form staj" id="staj" autocomplete="on">
+      <div class="hane"><label class="etiket" for="i-ad">Your name</label><input id="i-ad" name="name" autocomplete="name" maxlength="80"></div>
+      <div class="hane"><label class="etiket" for="i-kurum">Company</label><input id="i-kurum" name="organization" autocomplete="organization" maxlength="80"></div>
+      <fieldset class="hane genis"><legend class="etiket">Work you want to talk about</legend><div class="secim" id="isler"></div></fieldset>
+      <fieldset class="hane genis"><legend class="etiket">Work setup</legend><div class="secim">
+        <label><input type="radio" name="bicim" value="Remote"><span>Remote</span></label>
+        <label><input type="radio" name="bicim" value="On site"><span>On site</span></label>
+        <label><input type="radio" name="bicim" value="Hybrid"><span>Hybrid</span></label>
+      </div></fieldset>
+      <div class="hane genis"><label class="etiket" for="i-not">Anything to add</label><textarea id="i-not" rows="2" maxlength="600"></textarea></div>
+    </form>
+    <div class="kopya pembe">
+      <p class="etiket" id="kopya-b">Carbon copy</p>
+      <pre id="metin" aria-labelledby="kopya-b"></pre>
+      <div class="kopya-alt">
+        <a class="ana" id="gonder" href="#iletisim">Open in email</a>
+        <button type="button" id="metin-kopyala">Copy text</button>
       </div>
-      <ol class="zaman" aria-label="Timeline">
-        <li><time>Nov 2025</time><p><b>SHIROA</b>: first large project, 144 commits in three weeks.</p></li>
-        <li><time>Oct 2026</time><p><b>Spark News Agent</b>; first commit of the <b>Nightweft</b> site (15 Oct).</p></li>
-        <li><time>21-30 Oct</time><p><b>Nightweft Studio</b> set up and moved to the cloud. <b>Nightdle</b> live.</p></li>
-        <li><time>1 Nov</time><p><b>Nightweft Mobile</b>.</p></li>
-        <li><time>9-10 Nov</time><p><b>Aktar</b> and <b>Hızlı Not</b>.</p></li>
-        <li><time>16-18 Nov</time><p><b>HRN DOC+</b> started and reached 2.0. <b>TFT Kayıt</b>.</p></li>
-        <li class="onemli"><time>22 Nov</time><p><b>nightweft.app live in 10 languages.</b> A second agent (Antigravity) joined the setup.</p></li>
-        <li><time>23 Nov</time><p>Hybrid render; a Reel hit 24,092 views on day one.</p></li>
-        <li><time>2 Dec</time><p><b>CiteGrid</b> 4.0.0: AI search visibility audits.</p></li>
-        <li><time>14-16 Dec</time><p><b>Defterdar</b> started and went up on the server. <b>Pixel Game</b> became playable for the first time.</p></li>
-        <li><time>Dec 2026</time><p>HRN DOC+ 2.2.3. Looking for a software development internship.</p></li>
-      </ol>
+      <p class="kucuk">This page sends nothing; you send the email yourself.</p>
     </div>
   </div>
-</section>
-
-<!-- ============================================================ CONTACT -->
-<section class="bolum" id="iletisim" aria-labelledby="h-iletisim">
-  <div class="kap">
-    <header class="bolum-bas">
-      <span class="bolum-no">[05]</span>
-      <h2 id="h-iletisim">Contact</h2>
-      <p>Write to me about an internship or a project. Email is the fastest way.</p>
-      <p>Looking for a summer internship (voluntary, flexible length): Bursa, Zonguldak, Istanbul, Ankara, another city, or remote.</p>
-    </header>
-    <div class="eposta-satir">
-      <a class="eposta" data-ep data-ep-yaz href="#iletisim">bugrahanyd [at] outlook [dot] com</a>
-      <button class="dugme kopyala" id="kopyala" type="button" hidden>Copy</button>
-    </div>
-    <div class="baglantilar">
-      <a class="bag" href="https://github.com/Bugrahanyd" target="_blank" rel="noopener"><span class="b-tur">GitHub</span><b>Bugrahanyd</b><span>Code repositories</span></a>
-      <a class="bag" href="https://tr.linkedin.com/in/bu%C4%9Frahan-ya%C4%9F%C4%B1z-demirci" target="_blank" rel="noopener"><span class="b-tur">LinkedIn</span><b>Buğrahan Yağız Demirci</b><span>Profile</span></a>
-      <a class="bag" href="https://bionluk.com/bugrahanyd" target="_blank" rel="noopener"><span class="b-tur">Bionluk</span><b>Freelance</b><span>Profile</span></a>
-      <a class="bag" href="https://nightweft.app/en" target="_blank" rel="noopener"><span class="b-tur">Web</span><b>nightweft.app</b><span>Game prices and Nightdle</span></a>
-      <a class="bag" href="https://www.instagram.com/nightweft/" target="_blank" rel="noopener"><span class="b-tur">Instagram</span><b>@nightweft</b><span>Game videos (Turkish)</span></a>
-      <a class="bag" href="https://www.youtube.com/@hydrabon" target="_blank" rel="noopener"><span class="b-tur">YouTube</span><b>HydRaboN</b><span>My team's channel</span></a>
-    </div>
-  </div>
+  <p class="gizli" role="status" id="duyuru"></p>
+  <ul class="baglar">
+    <li><a href="https://github.com/Bugrahanyd" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://tr.linkedin.com/in/bu%C4%9Frahan-ya%C4%9F%C4%B1z-demirci" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://bionluk.com/bugrahanyd" target="_blank" rel="noopener">Bionluk</a></li>
+    <li><a href="https://nightweft.app/en" target="_blank" rel="noopener">nightweft.app</a></li>
+    <li><a href="https://www.instagram.com/nightweft/" target="_blank" rel="noopener">Instagram @nightweft</a></li>
+    <li><a href="https://www.youtube.com/@hydrabon" target="_blank" rel="noopener">YouTube HydRaboN</a></li>
+  </ul>
 </section>
 
 </main>
 
 <footer class="alt">
-  <div class="kap">
-    <p>This site was also built with an AI agent (Claude Code); facts come from the projects' own records and numbers from the repositories.</p>
-    <p>Last updated: 25 December 2026 · Buğrahan Yağız Demirci</p>
-  </div>
+  <p>This site was also built with an AI coding agent (Claude Code); the facts come from the projects' own records and the numbers from the repositories.</p>
+  <p>Last updated: 26 December 2026. Typeface: Sofia Sans (<a href="../assets/font/OFL.txt">SIL OFL</a>).</p>
 </footer>
 </body>
 </html>

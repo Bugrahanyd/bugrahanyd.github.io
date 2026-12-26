@@ -3,457 +3,464 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0a0b09">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131312" media="(prefers-color-scheme: dark)">
 <title>Buğrahan Yağız Demirci | Yazılım portfolyosu</title>
-<meta name="description" content="Yönetim Bilişim Sistemleri öğrencisi. YZ ajanlarını yöneterek web, mobil ve masaüstü yazılımları fikirden yayına taşıyorum: Nightweft, Defterdar, CiteGrid, HRN DOC+ ve daha fazlası.">
+<meta name="description" content="Yönetim Bilişim Sistemleri öğrencisi, yazılım geliştirme stajı arıyor. YZ ajanlarını yöneterek web, mobil ve masaüstü yazılımları fikirden yayına taşıyor: Nightweft, Defterdar, CiteGrid, HRN DOC+.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://bugrahanyd.github.io/">
 <meta property="og:title" content="Buğrahan Yağız Demirci | Yazılım portfolyosu">
-<meta property="og:description" content="YZ ajanlarını yöneterek web, mobil ve masaüstü yazılımları fikirden yayına taşıyorum.">
+<meta property="og:description" content="Kodu ajanlar yazıyor. Geçer mi kalır mı, ben söylüyorum.">
 <meta property="og:locale" content="tr_TR">
+<meta property="og:image" content="https://bugrahanyd.github.io/img/og-tr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Buğrahan Yağız Demirci, teslim tutanağı biçiminde portfolyo">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://bugrahanyd.github.io/">
 <link rel="alternate" hreflang="tr" href="https://bugrahanyd.github.io/">
 <link rel="alternate" hreflang="en" href="https://bugrahanyd.github.io/en/">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<script>/* hareket: azaltma kapalıysa giriş animasyonuna hazırlan (assets/hareket.js); 2,5 sn içinde başlamazsa içerik normal görünür */(function(d){try{if("noModule"in HTMLScriptElement.prototype&&!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("anim");setTimeout(function(){if(!d.classList.contains("anim-hazir"))d.classList.remove("anim")},2500)}}catch(e){}})(document.documentElement)</script>
-<link rel="stylesheet" href="assets/app.css?v=20261225a">
-<script src="assets/config.js?v=20261225a" defer></script>
-<script src="assets/app.js?v=20261225a" defer></script>
-<script type="module" src="assets/hareket.js?v=20261225a"></script>
+<link rel="preload" href="assets/font/sofia-sans-extra-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/font/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>/* seçilmiş temayı ilk boyamadan önce uygula */try{var t=localStorage.getItem("tema");if(t)document.documentElement.setAttribute("data-tema",t)}catch(e){}</script>
+<link rel="stylesheet" href="assets/app.css?v=20261226a">
+<script src="assets/config.js?v=20261226a" defer></script>
+<script src="assets/app.js?v=20261226a" defer></script>
 </head>
 <body>
-<a class="atla" href="#projeler">Projelere geç</a>
+<a class="atla" href="#nightweft">İşlere geç</a>
+
+<svg class="gizli-svg" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="murekkep" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="7" result="g"/>
+    <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -5.5 3.9" result="m"/>
+    <feComposite in="SourceGraphic" in2="m" operator="in" result="s"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="3" result="d"/>
+    <feDisplacementMap in="s" in2="d" scale="2.4"/>
+  </filter>
+</svg>
 
 <header class="ust">
-  <div class="kap ust-ic">
-    <a class="logo" href="#giris" aria-label="Başa dön">~/byd<span class="imlec" aria-hidden="true"></span></a>
-    <nav class="ust-nav" aria-label="Bölümler">
-      <a href="#projeler">Projeler</a>
-      <a href="#yetenekler">Yetenekler</a>
-      <a href="#yz">YZ ile çalışma</a>
-      <a href="#deneyim">Deneyim</a>
-      <a href="#iletisim">İletişim</a>
-    </nav>
-    <a class="dugme ust-ilet" href="#iletisim">İletişim</a>
-    <a class="dil-btn" id="dil" href="en/" hreflang="en" lang="en" aria-label="English version">EN <span aria-hidden="true">/ tr</span></a>
+  <nav class="uclar" aria-label="Nüshalar">
+    <a class="uc-beyaz" href="#giris">Tutanak</a>
+    <a class="uc-sari" href="#nightweft">Nightweft</a>
+    <a class="uc-pembe" href="#defterdar" lang="tr">Defterdar</a>
+    <a class="uc-mavi" href="#citegrid">CiteGrid</a>
+    <a class="uc-yesil" href="#hrndoc">HRN DOC+</a>
+    <a class="uc-beyaz" href="#diger">Diğer işler</a>
+    <a class="uc-karbon" href="#yz">Kim ne yaptı</a>
+    <a class="uc-beyaz" href="#deneyim">Geçmiş</a>
+    <a class="uc-sari" href="#iletisim">Staj formu<span class="uc-sayi" id="uc-sayi" hidden></span></a>
+  </nav>
+  <div class="ust-ayar">
+    <button type="button" id="tema" hidden></button>
+    <a id="dil" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
   </div>
 </header>
 
 <main>
 
-<!-- ============================================================ GİRİŞ -->
-<section class="giris" id="giris" aria-labelledby="ad">
-  <pre class="ascii" id="ascii" aria-hidden="true"></pre>
-  <div class="kap">
-    <p class="istem"><span><span class="dolar">$</span> whoami<span class="yanip" aria-hidden="true"></span></span><span class="durum-cip">Staj arıyor · yazılım geliştirme</span></p>
-    <h1 class="ad" id="ad"><span>BUĞRAHAN YAĞIZ</span><span class="ad-2">DEMİRCİ</span></h1>
-
-    <div class="tanit">
-      <div class="foto" id="foto" data-src="img/foto.jpg"><span class="foto-bas" aria-hidden="true">BYD</span></div>
-      <p class="ozet"><b>Yönetim Bilişim Sistemleri öğrencisiyim.</b> YZ ajanlarını yöneterek web, mobil ve masaüstü yazılımları fikirden yayına taşıyorum: kapsamı, mimariyi ve "bitti" ölçütünü ben koyuyorum, kodu ajanlara yazdırıp test ediyorum.</p>
-      <div class="dugmeler">
-        <a class="dugme dolu" data-ep href="#iletisim">E-posta <span aria-hidden="true">↗</span></a>
-        <a class="dugme" href="https://github.com/Bugrahanyd" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-        <a class="dugme" href="https://tr.linkedin.com/in/bu%C4%9Frahan-ya%C4%9F%C4%B1z-demirci" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-      </div>
+<!-- ============================================================ TUTANAK -->
+<section class="nusha beyaz ilk" id="giris" aria-labelledby="ad">
+  <div class="form kapak">
+    <div class="hane h-ad">
+      <p class="etiket">Teslim eden</p>
+      <h1 id="ad" lang="tr"><span>Buğrahan Yağız</span> <span>Demirci</span></h1>
     </div>
+    <div class="hane h-foto">
+      <p class="etiket">Fotoğraf</p>
+      <img src="img/foto.jpg" alt="Buğrahan Yağız Demirci" width="640" height="640">
+    </div>
+    <div class="hane h-aranan">
+      <p class="etiket">Aradığım</p>
+      <p class="buyuk">Yazılım geliştirme stajı</p>
+      <p>Yaz stajı, gönüllü, süre esnek. Bursa, Zonguldak, İstanbul, Ankara, başka bir şehir ya da uzaktan.</p>
+    </div>
+    <div class="hane h-okul">
+      <p class="etiket">Öğrenci</p>
+      <p class="orta">Yönetim Bilişim Sistemleri, 2. sınıf</p>
+      <p lang="tr">Bandırma Onyedi Eylül Üniversitesi</p>
+    </div>
+    <div class="hane h-is">
+      <p class="etiket">Yaptığım iş</p>
+      <p class="orta">Ne yapılacağını ve ne zaman bitmiş sayılacağını ben yazarım. Kodu YZ ajanları yazar. Ben denerim: kalırsa geri gider, geçerse yayına çıkar.</p>
+    </div>
+    <a class="hane h-eniyi sari" href="#nightweft">
+      <span class="etiket">En iyi teslim</span>
+      <b lang="en">Nightweft</b>
+      <span class="h-eniyi-ne">Oyun fiyatlarını karşılaştıran site. 10 dilde yayında.</span>
+      <span class="damga kabul vur" aria-hidden="true"><span>Kabul</span><small>22.11.2026</small></span>
+    </a>
+    <p class="hane h-ilet">
+      <a data-ep href="#iletisim">E-posta</a>
+      <a href="https://github.com/Bugrahanyd" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://tr.linkedin.com/in/bu%C4%9Frahan-ya%C4%9F%C4%B1z-demirci" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </div>
+</section>
 
-    <dl class="sayilar">
-      <div class="sayi"><dt><b>commit</b> · Nightweft deposu</dt><dd>732</dd></div>
-      <div class="sayi"><dt><b>dil</b> · nightweft.app yayında</dt><dd>10</dd></div>
-      <div class="sayi"><dt><b>APK</b> · HRN DOC+ 27 MB'tan</dt><dd>17<small>MB</small></dd></div>
-      <div class="sayi"><dt><b>otomatik test</b> · Defterdar, hepsi geçiyor</dt><dd>245</dd></div>
+<!-- ============================================================ SARI: NIGHTWEFT -->
+<span id="projeler"></span>
+<article class="nusha sari" id="nightweft" aria-labelledby="p1">
+  <div class="baslik">
+    <h2 id="p1" lang="en">Nightweft</h2>
+    <p class="ne">Oyun fiyatı karşılaştırma ve keşif sitesi</p>
+    <span class="damga vur"><span>Yayında</span><small>22.11.2026</small></span>
+  </div>
+  <div class="form nw">
+    <figure class="hane g-gorsel">
+      <a href="img/nightdle-tr.webp" target="_blank" rel="noopener"><img src="img/nightdle-tr.webp" alt="nightweft.app üzerindeki günlük tahmin bulmacası Nightdle: beş tür ve Fiyat Düellosu" width="1280" height="540" loading="lazy" decoding="async"></a>
+    </figure>
+    <div class="hane g-istek">
+      <h3 class="etiket">İstek</h3>
+      <p class="orta">Oyun fiyatları mağazalara dağınık. Türkiye fiyatlarını tek yerde karşılaştırmak zor.</p>
+    </div>
+    <div class="hane g-teslim">
+      <h3 class="etiket">Teslim edilen</h3>
+      <p>Mağaza fiyatlarını (IsThereAnyDeal verisi) tek sayfada toplayan, Türkiye fiyatlarını öne alan site: fırsat panosu, oyun sayfaları, 5 türlü günlük bulmaca <b>Nightdle</b> ve resmî espor yayınlarını toplayan Canlı Nabız.</p>
+    </div>
+    <div class="hane g-rol">
+      <h3 class="etiket">Benim payım</h3>
+      <p>Kurucu ve ürün sahibi: fikir, kapsam, 10 parçalık iş planı, marka, tasarım kararları, test ve yayın kararı. Sunucu kurulumu ekip arkadaşımda.</p>
+    </div>
+    <div class="hane g-sart">
+      <h3 class="etiket">Kabul şartı: biri kalırsa iş geri gider</h3>
+      <ul class="sartlar">
+        <li>Tip denetimi</li><li>Lint</li><li>Dil kontrolü</li><li>Derleme</li>
+      </ul>
+    </div>
+    <div class="hane g-sayi">
+      <h3 class="etiket">Kayıt</h3>
+      <p class="sayi"><b>10</b> dil</p>
+      <p class="sayi"><b>732</b> commit</p>
+    </div>
+    <div class="hane g-alt">
+      <p class="teknik">Next.js 15, React 19, TypeScript, Tailwind CSS 4, Prisma, PostgreSQL, Docker, Caddy</p>
+      <p class="git"><a href="https://nightweft.app/tr" target="_blank" rel="noopener">nightweft.app</a> <a href="https://nightweft.app/tr/nightdle" target="_blank" rel="noopener">Nightdle</a></p>
+      <button class="mulakat" type="button" data-is="Nightweft" aria-pressed="false" hidden><span>Konuşalım</span><small>staj formuna ekler</small></button>
+    </div>
+  </div>
+</article>
+
+<!-- ============================================================ PEMBE: DEFTERDAR -->
+<article class="nusha pembe" id="defterdar" aria-labelledby="p2">
+  <div class="baslik">
+    <h2 id="p2" lang="tr">Defterdar</h2>
+    <p class="ne">Derste ve küçük işletmede kullanılacak ön muhasebe uygulaması</p>
+    <span class="damga vur"><span>Çalışıyor</span><small>kod gizli depoda</small></span>
+  </div>
+  <div class="form df">
+    <section class="hane fis" aria-labelledby="fis-b">
+      <h3 class="etiket" id="fis-b">Kuralı deneyin</h3>
+      <p class="orta">Defterdar'da borcu alacağına eşit olmayan fişi veritabanı kabul etmez. Bu fişte 1 lira fark var, düzeltin.</p>
+      <div class="fis-tablo" role="group" aria-label="Örnek muhasebe fişi">
+        <span class="fis-bas"></span><span class="fis-bas">Borç</span><span class="fis-bas">Alacak</span>
+        <label for="f1"><b>120</b> Alıcılar</label><input id="f1" data-yon="b" inputmode="numeric" autocomplete="off" maxlength="7" value="12000"><i></i>
+        <label for="f2"><b>600</b> Yurt içi satışlar</label><i></i><input id="f2" data-yon="a" inputmode="numeric" autocomplete="off" maxlength="7" value="10000">
+        <label for="f3"><b>391</b> Hesaplanan KDV</label><i></i><input id="f3" data-yon="a" inputmode="numeric" autocomplete="off" maxlength="7" value="1999">
+        <span class="fis-top">Toplam</span><output class="fis-top" id="tb" for="f1">12.000</output><output class="fis-top" id="ta" for="f2 f3">11.999</output>
+      </div>
+      <div class="fis-sonuc">
+        <span class="damga ret" id="fis-damga"><span>İade</span></span>
+        <p id="fis-yazi" role="status">Fark 1 TL. Bu fiş kaydedilmez.</p>
+      </div>
+      <p class="kucuk">Kural bu sayfada göstermek için yeniden yazıldı; tutarlar örnek, hiçbir yere gönderilmez.</p>
+    </section>
+    <figure class="hane g-gorsel">
+      <a href="img/defterdar-beyanname.webp" target="_blank" rel="noopener"><img src="img/defterdar-beyanname.webp" alt="Defterdar, Beyannameler ekranı: örnek şirket için KDV, muhtasar, damga, geçici ve kurumlar vergisi taslakları" width="1280" height="800" loading="lazy" decoding="async"></a>
+      <figcaption>Beyanname taslakları. Görüntüdeki şirket kurgusal.</figcaption>
+    </figure>
+    <div class="hane g-istek">
+      <h3 class="etiket">İstek</h3>
+      <p>Fatura, fiş, defter, bilanço ve beyanname birbirine bağlı; elle tutulunca bir hata hepsine yayılıyor. Hem derste gösterilecek hem küçük işletmede kullanılacak sade bir uygulama.</p>
+    </div>
+    <div class="hane g-teslim">
+      <h3 class="etiket">Teslim edilen</h3>
+      <p>Fatura kesilince fiş ve stok hareketi kendiliğinden oluşur; yevmiye, büyük defter, mizan, bilanço ve gelir tablosu aynı kayıttan çıkar. Cari, stok, çek ve senet, amortisman, puantaj, bordro ve 6 tür beyanname taslağı. Öğrenciye mali tablo analizi ve içine bilerek hata konmuş defterde denetim alıştırması. GİB'e gönderim yapılmaz.</p>
+    </div>
+    <div class="hane g-rol">
+      <h3 class="etiket">Benim payım</h3>
+      <p>Fikir, kapsam ve ürün kararları; ekranları kendim deneyip düzeltilecekleri çıkarmak, muhasebe hocamın isteklerini işe çevirmek.</p>
+    </div>
+    <div class="hane g-sayi">
+      <h3 class="etiket">Kayıt</h3>
+      <p class="sayi"><b>245</b> otomatik test, hepsi geçiyor</p>
+    </div>
+    <div class="hane g-alt">
+      <p class="teknik">Next.js 16, React 19, TypeScript, PostgreSQL, Prisma, Vitest, Playwright, Docker</p>
+      <button class="mulakat" type="button" data-is="Defterdar" aria-pressed="false" hidden><span>Konuşalım</span><small>staj formuna ekler</small></button>
+    </div>
+  </div>
+</article>
+
+<!-- ============================================================ MAVİ: CITEGRID -->
+<article class="nusha mavi" id="citegrid" aria-labelledby="p3">
+  <div class="baslik">
+    <h2 id="p3" lang="en">CiteGrid</h2>
+    <p class="ne">Sitelerin YZ arama motorlarına görünürlüğünü denetleyen araç</p>
+    <span class="damga vur"><span>Kod açık</span><small>sürüm 4.0.0</small></span>
+  </div>
+  <div class="form cg">
+    <div class="hane g-istek">
+      <h3 class="etiket">İstek</h3>
+      <p class="orta">ChatGPT arama, Perplexity ve YZ ajanları bir siteyi ne kadar okuyabiliyor? Bunu görmek zor, sorunlar dağınık dosyalarda.</p>
+    </div>
+    <figure class="hane g-gorsel">
+      <a href="img/citegrid-rapor.webp" target="_blank" rel="noopener"><img src="img/citegrid-rapor.webp" alt="CiteGrid raporu: nightweft.app için altı başlıkta teknik puan ve YZ tarayıcılarına izin tablosu (arayüz İngilizce)" width="1280" height="800" loading="lazy" decoding="async"></a>
+    </figure>
+    <section class="hane revizyon" aria-labelledby="rev-b">
+      <h3 class="etiket" id="rev-b">İade kaydı, 25 Aralık 2026</h3>
+      <p>Raporları gerçek sitelerde, kendi projelerim dahil, okuyunca geri gönderdiklerim:</p>
+      <table>
+        <thead><tr><th scope="col">İade</th><th scope="col">Düzeltme</th></tr></thead>
+        <tbody>
+          <tr><td>Üretilen robots.txt sitenin kendi kurallarını taşımıyordu</td><td>Kurallar korunuyor, gizli yollar yeniden açılmıyor</td></tr>
+          <tr><td>Yalnız ilk 80 bağlantıya bakıyordu</td><td>Sınır kalktı, sayfanın tamamı okunuyor</td></tr>
+          <tr><td>Yaygın olmayan agent.json yoksa puan kırıyordu</td><td>Ceza değil, küçük bir artı</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <div class="hane g-teslim">
+      <h3 class="etiket">Teslim edilen</h3>
+      <p>URL'yi ve en çok 4 alt sayfayı 6 başlıkta puanlar: RFC 9309'a göre robots.txt, llms.txt, JSON-LD, JavaScript'siz okunabilirlik. Düzeltilmiş dosyaları kendi ZIP yazıcısıyla <b>Fix Kit</b> olarak verir. Zamanlı denetim, webhook uyarısı ve CI için komut satırı aracı var. Puan aracın kendi teknik puanıdır.</p>
+    </div>
+    <div class="hane g-rol">
+      <h3 class="etiket">Güvenlik şartı</h3>
+      <p>Her dış istek SSRF korumasından geçer: özel ağ, loopback ve bulut metadata adresleri yönlendirmeden sonra da kapalı. Ödeme webhook'larında ham gövdeyle HMAC doğrulaması.</p>
+    </div>
+    <div class="hane g-sayi">
+      <h3 class="etiket">Kayıt</h3>
+      <p class="sayi"><b>0</b> npm bağımlılığı</p>
+      <p class="sayi"><b>~8.000</b> satır</p>
+    </div>
+    <div class="hane g-alt">
+      <p class="teknik">Node.js 24, node:sqlite, node:test, JSON-LD, Docker, HMAC</p>
+      <p class="git"><a data-repo="citegrid" hidden>GitHub</a></p>
+      <button class="mulakat" type="button" data-is="CiteGrid" aria-pressed="false" hidden><span>Konuşalım</span><small>staj formuna ekler</small></button>
+    </div>
+  </div>
+</article>
+
+<!-- ============================================================ YEŞİL: HRN DOC+ -->
+<article class="nusha yesil" id="hrndoc" aria-labelledby="p4">
+  <div class="baslik">
+    <h2 id="p4" lang="en">HRN DOC+</h2>
+    <p class="ne">Android tablet uygulaması: dosya, not ve piksel çizim</p>
+    <span class="damga vur"><span>Kod açık</span><small>sürüm 2.2.3</small></span>
+  </div>
+  <div class="form hd">
+    <figure class="hane g-gorsel">
+      <a href="img/hrndoc-panel.webp" target="_blank" rel="noopener"><img src="img/hrndoc-panel.webp" alt="HRN DOC+ sol paneli: Dosyalar, Pen+, Creativity+, Pixel+, Çöp kutusu, Temizleyici, Ayarlar" width="1280" height="800" loading="lazy" decoding="async"></a>
+    </figure>
+    <figure class="hane g-gorsel2">
+      <a href="img/hrndoc-pixel.webp" target="_blank" rel="noopener"><img src="img/hrndoc-pixel.webp" alt="Pixel+ ekranı: piksel tuvali, katman paneli, saydamlık ayarı ve renk paleti" width="1280" height="800" loading="lazy" decoding="async"></a>
+    </figure>
+    <div class="hane kilo">
+      <h3 class="etiket">APK boyutu</h3>
+      <p class="kilo-sayi"><s>27</s> <b>17</b> MB</p>
+      <p class="kilo-kare" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i><i class="cikti"></i></p>
+      <p class="kucuk">Her kare 1 MB. Kırmızılar çıkarıldı.</p>
+    </div>
+    <div class="hane g-istek">
+      <h3 class="etiket">İstek</h3>
+      <p class="orta">Reklamsız dosya yöneticisi, kalem defteri ve piksel çizim aracı tek uygulamada olsun.</p>
+    </div>
+    <div class="hane g-teslim">
+      <h3 class="etiket">Teslim edilen</h3>
+      <p><b>Dosyalar</b>, el yazısını yazıya çeviren <b>Pen+</b>, <b>Creativity+</b>, katmanlı ve animasyonlu <b>Pixel+</b>, Temizleyici. Güncellemeler kendi sunucumdan uygulamanın içine iniyor.</p>
+    </div>
+    <div class="hane g-rol">
+      <h3 class="etiket">Benim payım</h3>
+      <p>Gereksinimleri bölüm bölüm yazdım. Her sürümü emülatör görüntüsünde ve tablette denedim, hataları geri gönderdim. 1.1'den 2.2.3'e böyle geldi.</p>
+    </div>
+    <div class="hane g-alt">
+      <p class="teknik">Kotlin, Jetpack Compose, ML Kit, Android</p>
+      <p class="git"><a data-repo="hrndoc" hidden>GitHub</a></p>
+      <button class="mulakat" type="button" data-is="HRN DOC+" aria-pressed="false" hidden><span>Konuşalım</span><small>staj formuna ekler</small></button>
+    </div>
+  </div>
+</article>
+
+<!-- ============================================================ BEYAZ: DİĞER İŞLER + DÖKÜM + YETENEK -->
+<section class="nusha beyaz" id="diger" aria-labelledby="h-diger">
+  <div class="baslik"><h2 id="h-diger">Diğer işler</h2></div>
+
+  <div class="form fisler">
+    <article class="hane" id="studyo" aria-labelledby="s1">
+      <p class="damga kucuk-damga"><span>Çalışıyor</span></p>
+      <h3 id="s1"><span lang="en">Nightweft</span> Stüdyo</h3>
+      <p class="orta">Bilgisayarım kapalıyken de çalışan üretim ve otomasyon sunucusu. Aylık maliyeti 0.</p>
+      <p>Oracle Cloud'un ücretsiz ARM sunucusunda: Reels üretim hattı, haber radarı, zamanlı paylaşım, dosya kutusu Aktar. Ağır ffmpeg işleri HMAC imzalı isteklerle gider. Güncelleme derlenmezse sunucu eski sürüme kendisi döner. 210 commit.</p>
+      <p><b>Benim payım:</b> ihtiyaçlar ve sınırlar ("her araç sade kalsın"), her gün kullanıp denemek.</p>
+      <p class="teknik">Node.js, Docker, Caddy, Oracle Cloud, Chromium, ffmpeg. Kod gizli depoda.</p>
+      <button class="mulakat" type="button" data-is="Nightweft Stüdyo" aria-pressed="false" hidden><span>Konuşalım</span><small>staj formuna ekler</small></button>
+    </article>
+    <article class="hane" id="nightweft-mobil" aria-labelledby="s2">
+      <p class="damga kucuk-damga"><span>Testte</span></p>
+      <h3 id="s2"><span lang="en">Nightweft</span> Mobil</h3>
+      <p class="orta">Siteyle kod paylaşan Android uygulaması: bir düzeltme iki yere birden gider.</p>
+      <p>Fiyat kurallarını, dil sözlüklerini ve bulmacayı doğrudan siteden okur. Fiyatlar, Nightdle, Fiyat Düellosu, sohbet asistanı Weft ve "bilgisayarım kaldırır mı" kontrolü. İmzalı APK; bilerek henüz yayınlanmadı.</p>
+      <p><b>Benim payım:</b> kapsam, kod paylaşımı kararı, telefonda test.</p>
+      <p class="teknik">Expo, React Native, TypeScript, EAS Update. Kod gizli depoda.</p>
+      <button class="mulakat" type="button" data-is="Nightweft Mobil" aria-pressed="false" hidden><span>Konuşalım</span><small>staj formuna ekler</small></button>
+    </article>
+    <article class="hane" id="pixel" aria-labelledby="s3">
+      <p class="damga kucuk-damga"><span>Prototip</span></p>
+      <h3 id="s3" lang="en">Pixel Game</h3>
+      <p class="orta">Hikâyeli 2D piksel boss oyunu (çalışma adı). İlk 9 bölüm oynanabiliyor.</p>
+      <p>Boss dövüşleri, serbest gezilen harita, yetenek ağacı, kayıt, klavye ve gamepad. 59 hikâye belgesini kendi aracım Hikâye Ağacı gösteriyor. 48 otomatik testin hepsi geçiyor. Çizimler geçici, hikâye yayına kadar gizli.</p>
+      <p><b>Benim payım:</b> dünya, ana karakterler ve oyun kararları.</p>
+      <p class="teknik">Godot 4.8, GDScript, Node.js. Kod gizli depoda.</p>
+      <button class="mulakat" type="button" data-is="Pixel Game" aria-pressed="false" hidden><span>Konuşalım</span><small>staj formuna ekler</small></button>
+    </article>
+  </div>
+
+  <h3 class="ara" id="dokum">Küçük işlerin dökümü</h3>
+  <ul class="dokum">
+    <li><b>Adaptif Dil</b><span>Yazdığın İngilizceyi hata hata inceler; hatalardan tekrar kartı ve günlük bulmaca çıkarır.</span><em>Next.js, PostgreSQL, PWA</em></li>
+    <li><b>Hızlı Not</b><span>Kısayolla açılan Windows not kutusu; konuşmayı internetsiz yazıya çevirir, düzeltilen kelimeyi öğrenir.</span><em>C#, Python, faster-whisper</em><a data-repo="hizli-not" hidden aria-label="Hızlı Not, GitHub">GitHub</a></li>
+    <li><b>Aktar</b><span>Telefon, tablet ve bilgisayar arasında dosya taşır; tek komutla gönderim, 60 günde kendiliğinden silme.</span><em>Node.js, Service Worker, PWA</em><a data-repo="aktar" hidden aria-label="Aktar, GitHub">GitHub</a></li>
+    <li><b>TFT Kayıt</b><span>Maçı oyunu yavaşlatmadan kendiliğinden kaydeden tepsi uygulaması; ölçülen işlemci payı %0,3.</span><em>C#, ffmpeg, NVENC / AMF</em><a data-repo="tft-kayit" hidden aria-label="TFT Kayıt, GitHub">GitHub</a></li>
+    <li><b>mix</b><span>Şarkıların BPM, ton ve ses gücünü ölçer, açık bir formülle uyum puanlar, vuruş hizalı geçiş yapar.</span><em>Python, NumPy, ffmpeg</em><a data-repo="mix" hidden aria-label="mix, GitHub">GitHub</a></li>
+    <li><b>Spark News Agent</b><span>RSS'ten haber toplar, doğrulanmış olgulardan iki dilli özgün metin yazar, WordPress'e yayınlar.</span><em>Python, Gemini, WordPress REST</em><a data-repo="spark" hidden aria-label="Spark News Agent, GitHub">GitHub</a></li>
+    <li><b>SHIROA</b><span>YZ destekli müzik platformu denemesi: ayrı çalışan ön yüz, arka uç ve YZ servisleri. Üç haftada 144 commit.</span><em>TypeScript, Python, Docker</em><a data-repo="shiroa" hidden aria-label="SHIROA, GitHub">GitHub</a></li>
+    <li><b>Oyun Modu</b><span>Tek kısayolla yalnız oyunun internete çıkmasına izin verir, arka plan uygulamalarını dondurur.</span><em>PowerShell, Windows Güvenlik Duvarı</em><a data-repo="oyun-modu" hidden aria-label="GitHub">GitHub</a></li>
+    <li><b>HydRaboN Stüdyo</b><span>Konudan araştırmalı dikey video üreten deneme; kaynak yoksa video yok, yalnız serbest lisanslı görsel.</span><em>Node.js, Gemini, ffmpeg</em><a data-repo="hydrabon-studyo" hidden aria-label="HydRaboN Stüdyo, GitHub">GitHub</a></li>
+    <li><b>Playbook</b><span>Projeler arası ders defteri; yeni projede ajana ilk okutulan rehber. 117 commit.</span><em>Markdown, Git</em><a data-repo="playbook" hidden aria-label="Playbook, GitHub">GitHub</a></li>
+    <li><b>Nightweft Reels</b><span>Kendi sesimle oyun videoları. Tek video ilk gününde 24.092 izlenme; hesap onaylı.</span><em>Video</em><a href="https://www.instagram.com/nightweft/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><b>Klip yeniden kurgu</b><span>1080p kaydı 4K 60 kareye çıkaran, vuruşa oturan kurgu.</span><em>Real-ESRGAN, RIFE</em></li>
+    <li><b>Nightweft kimliği</b><span>"Kesik" logo ve favicon'dan uygulama ikonuna tam marka kiti.</span><em>SVG</em></li>
+  </ul>
+
+  <h3 class="ara" id="yetenekler">Hangi araç, hangi işte</h3>
+  <p class="ara-alt">Yalnız projelerde gerçekten kullanılanlar.</p>
+  <table class="matris">
+    <caption class="gizli">Araçlar ve kullanıldıkları işler</caption>
+    <thead><tr><td></td><th scope="col"><span>Nightweft</span></th><th scope="col"><span>Defterdar</span></th><th scope="col"><span>CiteGrid</span></th><th scope="col"><span>HRN DOC+</span></th><th scope="col"><span>Stüdyo</span></th><th scope="col"><span>Mobil</span></th><th scope="col"><span>Pixel Game</span></th><th scope="col"><span>Küçük işler</span></th></tr></thead>
+    <tbody>
+      <tr><th scope="row">TypeScript</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">JavaScript</th><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Python</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">C#</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">Kotlin</th><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">GDScript</th><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td></tr>
+      <tr><th scope="row">PowerShell</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">Next.js, React</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">React Native</th><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td></tr>
+      <tr><th scope="row">Jetpack Compose</th><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Tailwind CSS</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Node.js</th><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td></tr>
+      <tr><th scope="row">PostgreSQL</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">Prisma</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">SQLite</th><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Docker</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">Caddy</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Otomatik test</th><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td></tr>
+      <tr><th scope="row">PWA</th><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">ffmpeg</th><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">ML Kit</th><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Gemini API</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">faster-whisper</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+      <tr><th scope="row">Claude Code, Antigravity</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================================================ KARBON: KİM NE YAPTI -->
+<section class="nusha karbon" id="yz" aria-labelledby="h-yz">
+  <div class="baslik"><h2 id="h-yz">Kodu ajanlar yazıyor. Geçer mi kalır mı, ben söylüyorum.</h2></div>
+  <div class="yz">
+    <table class="gorev">
+      <caption>Bir işin yolu ve kimin elinden geçtiği</caption>
+      <thead><tr><th scope="col">Adım</th><th scope="col">Ben</th><th scope="col">Ajan</th><th scope="col">Ne olur</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Fikir</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><span class="gizli">hayır</span></td><td>Ne yapılacak, kim için, neden. Kısa bir not ya da sesli mesaj.</td></tr>
+        <tr><th scope="row">Plan</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><span class="gizli">hayır</span></td><td>Büyük iş parçalara bölünür, kabul ölçütü yazılır.</td></tr>
+        <tr><th scope="row">Yazım</th><td><span class="gizli">hayır</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td>Site, uygulama ve araçların kodunun neredeyse tamamı.</td></tr>
+        <tr><th scope="row">Denetim</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td>Derleme, ölçüm, ekran görüntüsü. Sonra kendim kullanırım.</td></tr>
+        <tr><th scope="row">Düzeltme</th><td><span class="gizli">hayır</span></td><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td>Her hata ortak kural kitabına bir kural olarak girer.</td></tr>
+        <tr><th scope="row">Yayın</th><td><i class="x" aria-hidden="true"></i><span class="gizli">evet</span></td><td><span class="gizli">hayır</span></td><td>Yalnız benim onayımla. Para, hukuk ve silme de öyle.</td></tr>
+      </tbody>
+    </table>
+    <div class="cizik">
+      <svg viewBox="0 0 488 72" role="img" aria-label="732 commit'in 713'ünde Claude ortak yazar"><defs><pattern id="cz" width="4" height="12" patternUnits="userSpaceOnUse"><rect width="2" height="9" fill="currentColor"/></pattern><pattern id="cz2" width="4" height="12" patternUnits="userSpaceOnUse"><rect width="2.6" height="9" class="cz2"/></pattern></defs><path d="M0 0H488V60H412V72H0Z" fill="url(#cz)"/><rect x="412" y="60" width="76" height="12" fill="url(#cz2)"/></svg>
+      <p><b>713 / 732</b> Her çizgi Nightweft deposunda bir commit. Beyazlarda Claude ortak yazar, kırmızılarda değil. Hangi ajanın yazdığı her commit'te görünür.</p>
+    </div>
+    <p class="duzen"><b>Kurduğum düzen:</b> Claude Code ve Antigravity aynı kural kitabını ve aynı hafızayı okur. İş bölümü dosyası kimin neyi aldığını yazar. Riskli adımda (silme, gönderme) bir izleyici haber verir, önce bana sorulur. Hangi parçanın neden yazıldığını ve işin neresinde olduğumuzu bilirim.</p>
+  </div>
+</section>
+
+<!-- ============================================================ GEÇMİŞ -->
+<section class="nusha beyaz" id="deneyim" aria-labelledby="h-deneyim">
+  <div class="baslik"><h2 id="h-deneyim">Geçmiş</h2></div>
+  <div class="gecmis">
+    <dl class="roller">
+      <div><dt>Eki 2026, sürüyor</dt><dd><b>Nightweft,</b> kurucu ve ürün sahibi. Site, mobil uygulama, üretim sunucusu ve Instagram içeriği.</dd></div>
+      <div><dt>Eyl 2024, sürüyor</dt><dd><b>HydRaboN,</b> ekip üyesi. Nightweft'in sunucu altyapısı ekip arkadaşımla ortak; ekip kanalı için 4K klip kurgusu.</dd></div>
+      <div><dt>Kas 2026, sürüyor</dt><dd><b>Bionluk,</b> serbest çalışma. Seslendirme ve video işleri.</dd></div>
+      <div><dt>2025 - 2029 (beklenen)</dt><dd><b>Yönetim Bilişim Sistemleri,</b> lisans, 2. sınıf. Bandırma Onyedi Eylül Üniversitesi. Veritabanı ve programlama (C#) dersleri. İngilizce B2.</dd></div>
     </dl>
-  </div>
-</section>
-
-<!-- ============================================================ PROJELER -->
-<section class="bolum" id="projeler" aria-labelledby="h-projeler">
-  <div class="kap">
-    <header class="bolum-bas">
-      <span class="bolum-no">[01]</span>
-      <h2 id="h-projeler">Projeler</h2>
-      <p>Her kartta aynı dört soru: sorun ne, ne yaptım, benim rolüm ne, sonuç ne. Görsellere tıklayınca büyür.</p>
-    </header>
-
-    <div class="projeler">
-
-      <!-- P/01 Nightweft -->
-      <article class="proje" id="nightweft" aria-labelledby="p1">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/01 · WEB</span><span class="rozet yayinda">Yayında</span></div>
-          <h3 id="p1" lang="en">Nightweft</h3>
-          <p class="proje-tur">Oyun fiyatı karşılaştırma ve keşif sitesi</p>
-          <div class="proje-gorsel tek">
-            <a href="img/nightdle-tr.webp" target="_blank" rel="noopener"><img src="img/nightdle-tr.webp" alt="nightweft.app üzerindeki günlük tahmin bulmacası Nightdle: beş tür ve Fiyat Düellosu" width="1280" height="540" loading="lazy" decoding="async"></a>
-          </div>
-<dl class="okuma" aria-label="Özet veriler"><div><dt>nightweft.app</dt><dd><b>yayında</b></dd></div><div><dt>açılış</dt><dd><i>22.11.2026</i></dd></div><div><dt>diller</dt><dd><b>10</b></dd></div><div><dt>commit</dt><dd><b>732</b></dd></div><div><dt>nightdle türü</dt><dd><b>5</b> · her gün yeni</dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Sorun</dt><dd>Oyun fiyatları mağazalara dağınık; Türkiye fiyatlarını tek yerde karşılaştırmak zor.</dd>
-            <dt>Çözüm</dt><dd>Mağaza fiyatlarını (IsThereAnyDeal verisi) tek sayfada toplayan, Türkiye fiyatlarını öne alan site. Fırsat panosu, oyun sayfaları, günlük tahmin bulmacası <b>Nightdle</b> (5 tür) ve resmî espor yayınlarını toplayan Canlı Nabız.</dd>
-            <dt>Rolüm</dt><dd>Kurucu ve ürün sahibi: fikir, kapsam, 10 parçalık iş planı, marka, tasarım kararları, test ve yayın kararı. Kodu YZ ajanları yazdı (732 commit'in 713'inde Claude ortak yazar); sunucu kurulumu ekip arkadaşımda.</dd>
-            <dt>Sonuç</dt><dd>22 Kasım 2026'da 10 dilde yayına girdi. Tip denetimi, lint, dil kontrolü ve derleme geçmeden hiçbir iş "bitti" sayılmadı. Yalnız gerekli çerezler; video oynatıcıları onaydan sonra yüklenir.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Teknolojiler"><li>Next.js 15</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS 4</li><li>Prisma</li><li>PostgreSQL</li><li>Docker</li><li>Caddy</li></ul>
-          <div class="linkler">
-            <a class="dugme dolu" href="https://nightweft.app/tr" target="_blank" rel="noopener">nightweft.app <span aria-hidden="true">↗</span></a>
-            <a class="dugme" href="https://nightweft.app/tr/nightdle" target="_blank" rel="noopener">Nightdle <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- P/02 Defterdar -->
-      <article class="proje" id="defterdar" aria-labelledby="pdf">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/02 · WEB</span><span class="rozet yayinda">Çalışıyor</span></div>
-          <h3 id="pdf">Defterdar</h3>
-          <p class="proje-tur">Derste ve küçük işletmede kullanılacak ön muhasebe uygulaması</p>
-          <div class="proje-gorsel tek">
-            <a href="img/defterdar-beyanname.webp" target="_blank" rel="noopener"><img src="img/defterdar-beyanname.webp" alt="Defterdar, Beyannameler ekranı: örnek şirket için KDV, muhtasar, damga, geçici ve kurumlar vergisi taslakları" width="1280" height="800" loading="lazy" decoding="async"></a>
-          </div>
-<dl class="okuma" aria-label="Özet veriler"><div><dt>otomatik test</dt><dd><b>245</b> · hepsi geçiyor</dd></div><div><dt>hesap planı</dt><dd><i>Tekdüzen Hesap Planı</i></dd></div><div><dt>beyanname taslağı</dt><dd><b>6</b> tür</dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Sorun</dt><dd>Fatura, fiş, defter, bilanço ve beyanname birbirine bağlı; elle tutulunca bir hata hepsine yayılıyor. Hem derste gösterilecek hem küçük işletmede kullanılacak sade bir Türkçe uygulama istedim.</dd>
-            <dt>Çözüm</dt><dd>Fatura kesilince muhasebe fişi ve stok hareketi kendiliğinden oluşur; <b>yevmiye, büyük defter, mizan, bilanço ve gelir tablosu</b> aynı kayıttan çıkar. Cari, stok, çek ve senet, amortisman, puantaj, bordro ve beyanname taslakları var. Öğrenciler için mali tablo analizi ve içine bilerek hata konmuş defterde denetim alıştırması.</dd>
-            <dt>Rolüm</dt><dd>Fikir, kapsam ve ürün kararları; ekranları kendim deneyip düzeltilecekleri çıkarmak, muhasebe hocamın isteklerini işe çevirmek. Kodu YZ ajanları (Claude Code, Antigravity) yazdı.</dd>
-            <dt>Sonuç</dt><dd>Kendi sunucumda çalışıyor, hesapla giriliyor. Borcu alacağına eşit olmayan fişi veritabanı kabul etmiyor. Beyannameler taslaktır, GİB'e gönderim yapılmaz. Görüntüdeki şirket kurgusal.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Teknolojiler"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Vitest</li><li>Playwright</li><li>Docker</li></ul>
-          <p class="kapali">Kod gizli depoda</p>
-        </div>
-      </article>
-
-      <!-- P/03 CiteGrid -->
-      <article class="proje" id="citegrid" aria-labelledby="pcg">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/03 · WEB</span><span class="rozet suruyor">Yerelde çalışıyor</span></div>
-          <h3 id="pcg" lang="en">CiteGrid</h3>
-          <p class="proje-tur">Sitelerin YZ arama motorlarına görünürlüğünü denetleyen araç</p>
-          <div class="proje-gorsel tek">
-            <a href="img/citegrid-rapor.webp" target="_blank" rel="noopener"><img src="img/citegrid-rapor.webp" alt="CiteGrid raporu: nightweft.app için altı başlıkta teknik puan ve YZ tarayıcılarına izin tablosu (arayüz İngilizce)" width="1280" height="800" loading="lazy" decoding="async"></a>
-          </div>
-<dl class="okuma" aria-label="Özet veriler"><div><dt>sürüm</dt><dd><b>4.0.0</b></dd></div><div><dt>npm bağımlılığı</dt><dd><b>0</b> · yalnız Node.js 24</dd></div><div><dt>kod</dt><dd><i>~8k satır</i></dd></div><div><dt>puan modeli</dt><dd><b>6</b> ağırlıklı başlık</dd></div><div><dt>testler</dt><dd><i>node:test, birim + entegrasyon</i></dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Sorun</dt><dd>Bir sitenin ChatGPT arama, Perplexity, Google'ın YZ özellikleri ve YZ ajanları tarafından ne kadar okunabildiğini görmek zor; sorunlar dağınık dosyalarda.</dd>
-            <dt>Çözüm</dt><dd>URL'yi ve en çok 4 alt sayfayı 6 başlıklı, ağırlıklı ve deterministik bir modelle puanlar: RFC 9309'a göre robots.txt analizi, <b>llms.txt</b> denetimi, JSON-LD varlık grafiği, JS'siz okunabilirlik. Bulunan sorunlar için düzeltilmiş dosyaları kendi ZIP yazıcısıyla <b>Fix Kit</b> olarak paketler; yeni robots.txt sitenin mevcut kurallarını korur. Zamanlı yeniden denetim, webhook uyarıları ve CI için komut satırı aracı.</dd>
-            <dt>Rolüm</dt><dd>Ürün fikri ve kapsam; raporları gerçek sitelerde (kendi projelerim dahil) denetleyip kalibrasyon hatalarını bulmak ve neyin düzeleceğine karar vermek. Kod YZ ajanlarıyla (Antigravity, Claude Code), benim yönetimimde.</dd>
-            <dt>Sonuç</dt><dd>Puan aracın kendi teknik puanıdır, resmî bir Google ya da OpenAI ölçüsü değil. Her dış istek bir SSRF korumasından geçer: özel, loopback ve bulut metadata adresleri yönlendirmeden sonra da engellenir; yanıt boyutu ve süresi sınırlı. Ödeme webhook'larında ham gövde HMAC doğrulaması. Docker, Fly.io ve Render yapılandırmaları hazır.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Teknolojiler"><li>Node.js 24</li><li>node:sqlite</li><li>node:test</li><li>JSON-LD</li><li>Docker</li><li>HMAC</li></ul>
-          <div class="linkler">
-            <a class="dugme" data-repo="citegrid" hidden>GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- P/04 HRN DOC+ -->
-      <article class="proje" id="hrndoc" aria-labelledby="p2">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/04 · ANDROID</span><span class="rozet suruyor">Sürüyor</span></div>
-          <h3 id="p2" lang="en">HRN DOC+</h3>
-          <p class="proje-tur">Android tablet uygulaması: dosya, not ve piksel çizim</p>
-          <div class="proje-gorsel">
-            <a href="img/hrndoc-panel.webp" target="_blank" rel="noopener"><img src="img/hrndoc-panel.webp" alt="HRN DOC+ sol paneli: Dosyalar, Pen+, Creativity+, Pixel+, Çöp kutusu, Temizleyici, Ayarlar" width="1280" height="800" loading="lazy" decoding="async"></a>
-            <a href="img/hrndoc-pixel.webp" target="_blank" rel="noopener"><img src="img/hrndoc-pixel.webp" alt="Pixel+ ekranı: piksel tuvali, katman paneli, saydamlık ayarı ve renk paleti" width="1280" height="800" loading="lazy" decoding="async"></a>
-          </div>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Sorun</dt><dd>Tablette reklamsız dosya yöneticisi, kalem defteri ve piksel çizim aracını tek uygulamada istedim.</dd>
-            <dt>Çözüm</dt><dd><b>Dosyalar</b> (reklamsız dosya yöneticisi), <b>Pen+</b> (kalemle not, el yazısını yazıya çevirme), <b>Creativity+</b>, <b>Pixel+</b> (katmanlar, animasyon, çizim dersleri, fotoğraftan piksel), Temizleyici ve uygulama içi güncelleme.</dd>
-            <dt>Rolüm</dt><dd>Gereksinimleri bölüm bölüm tanımladım; her sürümü emülatör ekran görüntüleriyle denetleyip tablette test ettim, hataları geri bildirdim. Kodu YZ ajanları yazdı.</dd>
-            <dt>Sonuç</dt><dd>Kalem defteri olarak başladı, <b>1.1'den 2.2.3'e</b> geldi. APK boyutu <b>27 MB'tan 17 MB'a</b> indi. Güncellemeler kendi sunucumdan uygulamanın içine iniyor.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Teknolojiler"><li>Kotlin</li><li>Jetpack Compose</li><li>ML Kit</li><li>Android</li></ul>
-          <div class="linkler">
-            <a class="dugme" data-repo="hrndoc" hidden>GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- P/05 Nightweft Stüdyo -->
-      <article class="proje" id="studyo" aria-labelledby="p3">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/05 · SUNUCU</span><span class="rozet yayinda">Çalışıyor</span></div>
-          <h3 id="p3" lang="en">Nightweft Stüdyo</h3>
-          <p class="proje-tur">Bulutta çalışan üretim ve otomasyon sunucusu</p>
-<dl class="okuma" aria-label="Özet veriler"><div><dt>sunucu</dt><dd><i>ARM · 2 çekirdek · 12 GB</i></dd></div><div><dt>aylık maliyet</dt><dd><b>0</b></dd></div><div><dt>dış paket</dt><dd><b>yok</b> · yalnız Node.js</dd></div><div><dt>güncelleme</dt><dd><i>imzalı paket, SSH'sız</i></dd></div><div><dt>geri dönüş</dt><dd><b>otomatik</b></dd></div><div><dt>commit</dt><dd><b>210</b></dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Sorun</dt><dd>Video ve gönderi üretimi, zamanlı paylaşım ve kişisel araçlar bilgisayar kapalıyken de çalışmalı; aylık maliyet olmamalı.</dd>
-            <dt>Çözüm</dt><dd>Oracle Cloud'un ücretsiz ARM sunucusunda Docker ile çalışan merkez: Reels üretim hattı, haber radarı, zamanlı Instagram paylaşımı, cihazlar arası dosya kutusu <b>Aktar</b>, HRN DOC+ güncelleme sunucusu. <b>Hibrit render:</b> ağır ffmpeg ve yt-dlp işleri HMAC imzalı isteklerle sunucuda çalışır.</dd>
-            <dt>Rolüm</dt><dd>İhtiyaçları ve sınırları belirledim ("her araç sade kalsın"), günlük kullanıcısı ve test edeniyim. Kod, kurulum ve bakım YZ ajanlarıyla.</dd>
-            <dt>Sonuç</dt><dd>HTTPS sertifikasını Caddy kendisi yeniliyor. Tek şifreli giriş: yalnız özet saklanır, hatalı denemeye sınır var. Güncelleme derlenmezse sunucu eski sürüme kendisi döner.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Teknolojiler"><li>Node.js</li><li>Docker</li><li>Caddy</li><li>Oracle Cloud</li><li>Chromium</li><li>ffmpeg</li><li>HMAC</li></ul>
-          <p class="kapali">Kod gizli depoda</p>
-        </div>
-      </article>
-
-      <!-- P/06 Nightweft mobil -->
-      <article class="proje" id="nightweft-mobil" aria-labelledby="p5">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/06 · MOBİL</span><span class="rozet bekliyor">Test aşamasında</span></div>
-          <h3 id="p5" lang="en">Nightweft Mobil</h3>
-          <p class="proje-tur">Siteyle kod paylaşan Android uygulaması</p>
-<dl class="okuma" aria-label="Özet veriler"><div><dt>platform</dt><dd><i>Android (Expo)</i></dd></div><div><dt>ortak kod</dt><dd><b>fiyat kuralları, dil sözlükleri, bulmaca</b></dd></div><div><dt>güncelleme</dt><dd><i>OTA (EAS Update)</i></dd></div><div><dt>durum</dt><dd><i>testte, yayın yok</i></dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Sorun</dt><dd>Sitenin özelliklerini telefonda sunmak, ama iki ayrı kod tabanını elle senkron tutmamak.</dd>
-            <dt>Çözüm</dt><dd>Fiyat kurallarını, dil sözlüklerini ve bulmaca mantığını doğrudan siteden okuyan uygulama: bir düzeltme iki yere birden gider. Fiyatlar, Nightdle, Fiyat Düellosu, sohbet asistanı Weft, "Bilgisayarım bu oyunu kaldırır mı?" kontrolü.</dd>
-            <dt>Rolüm</dt><dd>Kapsam ve kod paylaşımı kararı, telefonda test.</dd>
-            <dt>Sonuç</dt><dd>İmzalı APK; küçük güncellemeler mağazaya gitmeden uygulamaya iniyor. Telefonda denendi; bilerek henüz yayınlanmadı.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Teknolojiler"><li>Expo</li><li>React Native</li><li>TypeScript</li><li>EAS Update</li></ul>
-          <p class="kapali">Kod gizli depoda</p>
-        </div>
-      </article>
-
-      <!-- P/07 Pixel Game -->
-      <article class="proje" id="pixel" aria-labelledby="p6">
-        <div class="proje-sol">
-          <div class="proje-ust"><span>P/07 · OYUN</span><span class="rozet suruyor">Prototip</span></div>
-          <h3 id="p6" lang="en">Pixel Game</h3>
-          <p class="proje-tur">Hikâyeli 2D piksel boss oyunu (çalışma adı)</p>
-<dl class="okuma" aria-label="Özet veriler"><div><dt>motor</dt><dd><i>Godot 4.8</i></dd></div><div><dt>platform</dt><dd><i>PC / mobil</i></dd></div><div><dt>oynanabilir</dt><dd><b>ilk 9 bölüm</b></dd></div><div><dt>otomatik test</dt><dd><b>48</b> · hepsi geçiyor</dd></div><div><dt>hikâye belgesi</dt><dd><b>59</b></dd></div></dl>
-        </div>
-        <div class="proje-sag">
-          <dl class="psb">
-            <dt>Sorun</dt><dd>Satılabilecek, hikâyesi güçlü bir oyunu küçük ekiple yapmak. Dünya ve kurallar dağılmadan önce oturmalı, sonra dövüşün gerçekten iyi hissettirip hissettirmediği denenmeli.</dd>
-            <dt>Çözüm</dt><dd>Dünya, karakterler ve oyun yapısı 59 belgede; bunları bağlantılarıyla gösteren kendi aracım <b>Hikâye Ağacı</b>. Üstüne Godot'ta <b>oynanabilir prototip</b>: boss dövüşleri, serbest gezilen harita, yetenek ağacı, ilişkiler, kayıt, Türkçe ve İngilizce, klavye ve gamepad.</dd>
-            <dt>Rolüm</dt><dd>Dünya, ana karakterler ve oyun kararları benim. Prototipin kodunu ve geçici çizimleri YZ ajanları yaptı.</dd>
-            <dt>Sonuç</dt><dd>İlk 9 bölüm menüden başlanıp oynanabiliyor. Çizimler geçici; sırada asıl karakter tasarımları var. Hikâye ayrıntıları yayına kadar gizli.</dd>
-          </dl>
-          <ul class="teknik" aria-label="Teknolojiler"><li>Godot 4.8</li><li>GDScript</li><li>Node.js</li><li>Piksel sanat</li><li>Oyun tasarımı</li></ul>
-          <p class="kapali">Kod gizli depoda</p>
-        </div>
-      </article>
-
-    </div>
-
-    <!-- Küçük yazılım işleri -->
-    <div class="alt-bas">
-      <h3>Daha küçük işler</h3>
-      <p>araçlar, botlar, denemeler</p>
-    </div>
-    <ul class="liste">
-      <li><span class="l-ad">Adaptif Dil</span><span class="l-ne">Yazdığın İngilizceyi hata hata inceleyen dil uygulaması; hatalarından tekrar kartları ve günlük bulmaca çıkarır.</span><span class="l-tek">Next.js · PostgreSQL · PWA</span></li>
-      <li><span class="l-ad">Hızlı Not</span><span class="l-ne">Kısayolla açılan Windows not kutusu; konuşmayı internetsiz yazıya çevirir, düzeltilen kelimeyi öğrenir.</span><span class="l-tek">C# · Python · faster-whisper</span><a class="l-link" data-repo="hizli-not" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">Aktar</span><span class="l-ne">Telefon, tablet ve bilgisayar arasında dosya taşıyan PWA; tek komutla gönderim, 60 günde kendiliğinden silme.</span><span class="l-tek">Node.js · Service Worker · PWA</span><a class="l-link" data-repo="aktar" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">Spark News Agent</span><span class="l-ne">RSS'ten haber toplayıp doğrulanmış olgulardan iki dilli özgün metin yazan, WordPress'e kendisi yayınlayan bot.</span><span class="l-tek">Python · Gemini · WordPress REST</span><a class="l-link" data-repo="spark" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">SHIROA</span><span class="l-ne">YZ destekli müzik platformu MVP'si: ayrı çalışan ön yüz, arka uç ve YZ servisleri. Üç haftada 144 commit.</span><span class="l-tek">TypeScript · Python · Docker</span><a class="l-link" data-repo="shiroa" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">mix</span><span class="l-ne">Şarkıların BPM, ton ve ses gücünü ölçüp açık bir formülle uyum puanlayan, vuruş hizalı geçiş yapan komut satırı aracı.</span><span class="l-tek">Python · numpy · ffmpeg</span><a class="l-link" data-repo="mix" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">TFT Kayıt</span><span class="l-ne">Oyunu yavaşlatmadan maçı kendiliğinden kaydeden tepsi uygulaması; ölçülen işlemci payı %0,3.</span><span class="l-tek">C# · ffmpeg · NVENC / AMF</span><a class="l-link" data-repo="tft-kayit" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">Oyun Modu</span><span class="l-ne">Tek kısayolla güvenlik duvarında yalnız oyunun internete çıkmasına izin verir, arka plan uygulamalarını dondurur.</span><span class="l-tek">PowerShell · Windows Güvenlik Duvarı</span><a class="l-link" data-repo="oyun-modu" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">HydRaboN Stüdyo</span><span class="l-ne">Konudan araştırmalı dikey video üreten deneme; kaynak yoksa video yok, yalnız serbest lisanslı görsel.</span><span class="l-tek">Node.js · Gemini · ffmpeg</span><a class="l-link" data-repo="hydrabon-studyo" hidden>GitHub ↗</a></li>
-      <li><span class="l-ad">Playbook</span><span class="l-ne">Projeler arası ders defteri; yeni projede ajana ilk okutulan rehber. 117 commit.</span><span class="l-tek">Markdown · Git</span><a class="l-link" data-repo="playbook" hidden>GitHub ↗</a></li>
-    </ul>
-
-    <!-- İçerik ve medya köşesi -->
-    <div class="alt-bas">
-      <h3>İçerik ve medya</h3>
-      <p>yazılım dışı, kısa</p>
-    </div>
-    <div class="medya">
-      <a class="medya-kart" href="https://www.instagram.com/nightweft/" target="_blank" rel="noopener"><span class="m-tur">Instagram · @nightweft</span><b>Nightweft Reels</b><span>Kendi sesimle oyun videoları. Tek video ilk gününde 24.092 izlenme; hesap onaylı.</span></a>
-      <div class="medya-kart"><span class="m-tur">Video · 4K</span><b>Klip yeniden kurgu</b><span>1080p kaydı Real-ESRGAN ve RIFE ile 4K 60 kareye çıkaran, vuruşa oturan kurgu.</span></div>
-      <div class="medya-kart"><span class="m-tur">Marka · SVG</span><b>Nightweft kimliği</b><span>"Kesik" logo ve favicon'dan uygulama ikonuna tam marka kiti.</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================ YETENEKLER -->
-<section class="bolum" id="yetenekler" aria-labelledby="h-yetenek">
-  <div class="kap">
-    <header class="bolum-bas">
-      <span class="bolum-no">[02]</span>
-      <h2 id="h-yetenek">Yetenekler</h2>
-      <p>Yalnız projelerde gerçekten kullanılanlar; yanında hangi projede.</p>
-    </header>
-    <div class="yetenek">
-      <div class="y-grup">
-        <h3>Diller</h3>
-        <ul>
-          <li>TypeScript <span>Nightweft, Defterdar</span></li>
-          <li>JavaScript <span>Stüdyo, CiteGrid</span></li>
-          <li>Python <span>Spark, mix</span></li>
-          <li>C# <span>TFT Kayıt, Hızlı Not</span></li>
-          <li>Kotlin <span>HRN DOC+</span></li>
-          <li>PowerShell <span>Oyun Modu</span></li>
-          <li>HTML / CSS <span>bu site</span></li>
-        </ul>
-      </div>
-      <div class="y-grup">
-        <h3>Web ve mobil</h3>
-        <ul>
-          <li>Next.js <span>Nightweft</span></li>
-          <li>React <span>Nightweft</span></li>
-          <li>Tailwind CSS <span>Nightweft</span></li>
-          <li>React Native <span>Expo</span></li>
-          <li>Jetpack Compose <span>HRN DOC+</span></li>
-          <li>PWA <span>Aktar, Defterdar</span></li>
-        </ul>
-      </div>
-      <div class="y-grup">
-        <h3>Arka uç ve altyapı</h3>
-        <ul>
-          <li>Node.js <span>Stüdyo</span></li>
-          <li>PostgreSQL <span>Defterdar, Nightweft</span></li>
-          <li>SQLite <span>CiteGrid</span></li>
-          <li>Docker <span>Stüdyo, site</span></li>
-          <li>Caddy <span>HTTPS</span></li>
-          <li>Oracle Cloud <span>ARM</span></li>
-          <li>Test <span>Vitest, Playwright</span></li>
-          <li>Git / GitHub <span>tüm projeler</span></li>
-        </ul>
-      </div>
-      <div class="y-grup">
-        <h3>Medya, YZ, oyun</h3>
-        <ul>
-          <li>ffmpeg <span>kayıt, render</span></li>
-          <li>Gemini API <span>Spark</span></li>
-          <li>faster-whisper <span>Hızlı Not</span></li>
-          <li>ML Kit <span>HRN DOC+</span></li>
-          <li>Claude Code, Antigravity <span>ajan</span></li>
-          <li>Godot <span>Pixel Game</span></li>
-        </ul>
-      </div>
-    </div>
-    <p class="not">Kodun büyük kısmını YZ ajanları yazdı. Kapsamı, kabul ölçütlerini ve testi ben yürüttüm; hangi parçanın neden yazıldığını ve işin neresinde olduğumuzu bilirim.</p>
-  </div>
-</section>
-
-<!-- ============================================================ YZ -->
-<section class="bolum" id="yz" aria-labelledby="h-yz">
-  <div class="kap">
-    <header class="bolum-bas">
-      <span class="bolum-no">[03]</span>
-      <h2 id="h-yz">YZ ile çalışma</h2>
-      <p>Abartısız: kod satırlarını ben yazmıyorum. Ajanların neyi, hangi kuralla yazacağını ve işin ne zaman bitmiş sayılacağını ben belirliyorum.</p>
-    </header>
-
-    <p class="yz-man">Kodu ajanlar yazıyor. <em>Sistemi, kuralları ve kararı</em> ben kuruyorum.</p>
-
-    <div class="uc">
-      <div>
-        <h3>Benim işim</h3>
-        <ul>
-          <li><b>Kapsam:</b> ne yapılacak, kim için, neden.</li>
-          <li><b>Plan:</b> büyük işi parçalara bölmek, sırayı koymak.</li>
-          <li><b>Kabul ölçütü:</b> derleme, ölçüm, ekran görüntüsü; sonra kendim kullanırım.</li>
-          <li><b>Son söz:</b> para, hukuk, yayın ve geri alınamaz her iş.</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Ajanların işi</h3>
-        <ul>
-          <li><b>Kod:</b> site, uygulama ve araçların neredeyse tamamı.</li>
-          <li><b>Otomasyon:</b> kurgu, zamanlı yayın, sunucu bakımı.</li>
-          <li><b>Araştırma:</b> kaynak doğrulama, benzerlik taraması.</li>
-          <li><b>Kayıt:</b> her kararı ortak hafızaya yazmak.</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Kurduğum düzen</h3>
-        <ul>
-          <li><b>İki ajan, tek kural kitabı:</b> Claude Code ve Antigravity aynı kuralları ve aynı hafızayı okur.</li>
-          <li><b>İş bölümü dosyası:</b> kim neyi aldı, neye dokunulmaz.</li>
-          <li><b>İzleyici:</b> riskli adımları (silme, gönderme) bildirir; hata varsa önce bana sorulur.</li>
-          <li><b>İz:</b> her commit'te hangi ajanın yazdığı görünür.</li>
-        </ul>
-      </div>
-    </div>
-
-    <ol class="akis" aria-label="Bir işin yolu">
-      <li><b>Fikir</b><span>Kısa not ya da sesli mesaj.</span></li>
-      <li><b>Plan</b><span>Kararlar tek tek konuşulur.</span></li>
-      <li><b>Yazım</b><span>Ajan yazar, uzun iş arka planda.</span></li>
-      <li><b>Denetim</b><span>Derleme, ölçüm, ekran görüntüsü.</span></li>
-      <li><b>Düzeltme</b><span>Her hata bir kurala dönüşür.</span></li>
-      <li><b>Yayın</b><span>Yalnız benim onayımla.</span></li>
+    <ol class="zaman" aria-label="Zaman çizelgesi">
+      <li><time>Kas 2025</time><span>SHIROA, ilk büyük deneme</span></li>
+      <li><time>15 Eki 2026</time><span>Nightweft'in ilk commit'i</span></li>
+      <li><time>21-30 Eki</time><span>Stüdyo buluta taşındı, Nightdle yayında</span></li>
+      <li><time>1 Kas</time><span>Nightweft Mobil</span></li>
+      <li><time>9-10 Kas</time><span>Aktar, Hızlı Not</span></li>
+      <li><time>16-18 Kas</time><span>HRN DOC+ 2.0, TFT Kayıt</span></li>
+      <li class="onemli"><time>22 Kas</time><span>nightweft.app 10 dilde yayında</span></li>
+      <li><time>2 Ara</time><span>CiteGrid 4.0.0</span></li>
+      <li><time>14-16 Ara</time><span>Defterdar açıldı, Pixel Game oynanabilir oldu</span></li>
     </ol>
-
-    <div class="kanitlar">
-      <div class="kanit"><div class="k-sayi">713<small> / 732</small></div><p>Nightweft deposunda Claude'un ortak yazar olduğu commit sayısı.</p></div>
-      <div class="kanit"><div class="k-sayi">2<small> ajan</small></div><p>Aynı repolarda, ortak kural kitabı ve ortak hafızayla çalışıyor.</p></div>
-      <div class="kanit"><div class="k-sayi">1<small> kural kitabı</small></div><p>Birine söylenen kural ötekine de geçer. Ücretli servis, paylaşım ve silme benim onayım olmadan yapılmaz.</p></div>
-    </div>
   </div>
 </section>
 
-<!-- ============================================================ DENEYİM -->
-<section class="bolum" id="deneyim" aria-labelledby="h-deneyim">
-  <div class="kap">
-    <header class="bolum-bas">
-      <span class="bolum-no">[04]</span>
-      <h2 id="h-deneyim">Deneyim</h2>
-    </header>
-    <div class="deneyim">
-      <div class="roller">
-        <div class="rol"><span class="r-tarih">Eki 2026 → bugün</span><h3>Nightweft <span>· kurucu, ürün sahibi</span></h3><p>Oyun keşif sitesi, mobil uygulama, üretim sunucusu ve Instagram içeriği. Ürün kararları, iş planı, test ve yayın.</p></div>
-        <div class="rol"><span class="r-tarih">Eyl 2024 → bugün</span><h3>HydRaboN <span>· ekip üyesi</span></h3><p>Ekip projelerinde yer alıyorum: Nightweft sunucu altyapısı ekip arkadaşımla ortak; ekip kanalı için 4K klip yeniden kurgusu.</p></div>
-        <div class="rol"><span class="r-tarih">Kas 2026 → bugün</span><h3>Bionluk <span>· serbest çalışma</span></h3><p>Seslendirme ve video işleri için serbest çalışma profili. <a href="https://bionluk.com/bugrahanyd" target="_blank" rel="noopener">Bionluk profili ↗</a></p></div>
-        <div class="rol"><span class="r-tarih">2025 → 2029 (beklenen)</span><h3>Yönetim Bilişim Sistemleri <span>· lisans, 2. sınıf</span></h3><p>Bandırma Onyedi Eylül Üniversitesi. Veritabanı ve programlama (C#) dersleri. İngilizce: B2.</p></div>
+<!-- ============================================================ SARI + PEMBE: STAJ FORMU -->
+<section class="nusha sari son" id="iletisim" aria-labelledby="h-iletisim">
+  <div class="baslik">
+    <h2 id="h-iletisim">Staj formu</h2>
+    <p class="ne">Doldurun, karbon kopyası e-posta olsun. En hızlı yol bu.</p>
+  </div>
+  <p class="adres"><a data-ep data-ep-yaz href="#iletisim">bugrahanyd [at] outlook [dot] com</a> <button type="button" id="kopyala" hidden>Adresi kopyala</button></p>
+  <div class="cift" id="cift" hidden>
+    <form class="form staj" id="staj" autocomplete="on">
+      <div class="hane"><label class="etiket" for="i-ad">Adınız</label><input id="i-ad" name="name" autocomplete="name" maxlength="80"></div>
+      <div class="hane"><label class="etiket" for="i-kurum">Kurum</label><input id="i-kurum" name="organization" autocomplete="organization" maxlength="80"></div>
+      <fieldset class="hane genis"><legend class="etiket">Konuşmak istediğiniz işler</legend><div class="secim" id="isler"></div></fieldset>
+      <fieldset class="hane genis"><legend class="etiket">Çalışma biçimi</legend><div class="secim">
+        <label><input type="radio" name="bicim" value="Uzaktan"><span>Uzaktan</span></label>
+        <label><input type="radio" name="bicim" value="Yerinde"><span>Yerinde</span></label>
+        <label><input type="radio" name="bicim" value="Karma"><span>Karma</span></label>
+      </div></fieldset>
+      <div class="hane genis"><label class="etiket" for="i-not">Eklemek istediğiniz</label><textarea id="i-not" rows="2" maxlength="600"></textarea></div>
+    </form>
+    <div class="kopya pembe">
+      <p class="etiket" id="kopya-b">Karbon kopya</p>
+      <pre id="metin" aria-labelledby="kopya-b"></pre>
+      <div class="kopya-alt">
+        <a class="ana" id="gonder" href="#iletisim">E-postada aç</a>
+        <button type="button" id="metin-kopyala">Metni kopyala</button>
       </div>
-      <ol class="zaman" aria-label="Zaman çizelgesi">
-        <li><time>Kas 2025</time><p><b>SHIROA</b>: ilk büyük deneme, üç haftada 144 commit.</p></li>
-        <li><time>Eki 2026</time><p><b>Spark News Agent</b>; <b>Nightweft</b> sitesinin ilk commit'i (15 Eki).</p></li>
-        <li><time>21-30 Eki</time><p><b>Nightweft Stüdyo</b> kuruldu, buluta taşındı. <b>Nightdle</b> yayında.</p></li>
-        <li><time>1 Kas</time><p><b>Nightweft Mobil</b>.</p></li>
-        <li><time>9-10 Kas</time><p><b>Aktar</b> ve <b>Hızlı Not</b>.</p></li>
-        <li><time>16-18 Kas</time><p><b>HRN DOC+</b> başladı, 2.0 oldu. <b>TFT Kayıt</b>.</p></li>
-        <li class="onemli"><time>22 Kas</time><p><b>nightweft.app 10 dilde yayında.</b> İkinci ajan (Antigravity) düzene katıldı.</p></li>
-        <li><time>23 Kas</time><p>Hibrit render; bir Reels ilk günde 24.092 izlenme.</p></li>
-        <li><time>2 Ara</time><p><b>CiteGrid</b> 4.0.0: YZ arama görünürlüğü denetimi.</p></li>
-        <li><time>14-16 Ara</time><p><b>Defterdar</b> başladı ve sunucuda açıldı. <b>Pixel Game</b> ilk kez oynanabilir oldu.</p></li>
-        <li><time>Ara 2026</time><p>HRN DOC+ 2.2.3. Yazılım geliştirme stajı arıyorum.</p></li>
-      </ol>
+      <p class="kucuk">Bu sayfa hiçbir bilgiyi göndermez; e-postayı siz gönderirsiniz.</p>
     </div>
   </div>
-</section>
-
-<!-- ============================================================ İLETİŞİM -->
-<section class="bolum" id="iletisim" aria-labelledby="h-iletisim">
-  <div class="kap">
-    <header class="bolum-bas">
-      <span class="bolum-no">[05]</span>
-      <h2 id="h-iletisim">İletişim</h2>
-      <p>Staj ya da proje için yazın. En hızlı yol e-posta.</p>
-      <p>Yaz stajı arıyorum (gönüllü, süre esnek): Bursa, Zonguldak, İstanbul, Ankara, başka bir şehir ya da uzaktan.</p>
-    </header>
-    <div class="eposta-satir">
-      <a class="eposta" data-ep data-ep-yaz href="#iletisim">bugrahanyd [at] outlook [dot] com</a>
-      <button class="dugme kopyala" id="kopyala" type="button" hidden>Kopyala</button>
-    </div>
-    <div class="baglantilar">
-      <a class="bag" href="https://github.com/Bugrahanyd" target="_blank" rel="noopener"><span class="b-tur">GitHub</span><b>Bugrahanyd</b><span>Kod depoları</span></a>
-      <a class="bag" href="https://tr.linkedin.com/in/bu%C4%9Frahan-ya%C4%9F%C4%B1z-demirci" target="_blank" rel="noopener"><span class="b-tur">LinkedIn</span><b>Buğrahan Yağız Demirci</b><span>Profil</span></a>
-      <a class="bag" href="https://bionluk.com/bugrahanyd" target="_blank" rel="noopener"><span class="b-tur">Bionluk</span><b>Serbest çalışma</b><span>Profil</span></a>
-      <a class="bag" href="https://nightweft.app/tr" target="_blank" rel="noopener"><span class="b-tur">Web</span><b>nightweft.app</b><span>Oyun fiyatları ve Nightdle</span></a>
-      <a class="bag" href="https://www.instagram.com/nightweft/" target="_blank" rel="noopener"><span class="b-tur">Instagram</span><b>@nightweft</b><span>Oyun videoları</span></a>
-      <a class="bag" href="https://www.youtube.com/@hydrabon" target="_blank" rel="noopener"><span class="b-tur">YouTube</span><b>HydRaboN</b><span>Ekibimin kanalı</span></a>
-    </div>
-  </div>
+  <p class="gizli" role="status" id="duyuru"></p>
+  <ul class="baglar">
+    <li><a href="https://github.com/Bugrahanyd" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://tr.linkedin.com/in/bu%C4%9Frahan-ya%C4%9F%C4%B1z-demirci" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://bionluk.com/bugrahanyd" target="_blank" rel="noopener">Bionluk</a></li>
+    <li><a href="https://nightweft.app/tr" target="_blank" rel="noopener">nightweft.app</a></li>
+    <li><a href="https://www.instagram.com/nightweft/" target="_blank" rel="noopener">Instagram @nightweft</a></li>
+    <li><a href="https://www.youtube.com/@hydrabon" target="_blank" rel="noopener">YouTube HydRaboN</a></li>
+  </ul>
 </section>
 
 </main>
 
 <footer class="alt">
-  <div class="kap">
-    <p>Bu site de bir YZ ajanıyla (Claude Code) hazırlandı; bilgiler projelerin kendi kayıtlarından, sayılar depolardan alındı.</p>
-    <p>Son güncelleme: 25 Aralık 2026 · Buğrahan Yağız Demirci</p>
-  </div>
+  <p>Bu site de bir YZ ajanıyla (Claude Code) hazırlandı; bilgiler projelerin kendi kayıtlarından, sayılar depolardan alındı.</p>
+  <p>Son güncelleme: 26 Aralık 2026. Yazı tipi: Sofia Sans (<a href="assets/font/OFL.txt">SIL OFL</a>).</p>
 </footer>
 </body>
 </html>
